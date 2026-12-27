@@ -1,0 +1,3202 @@
+[
+  {
+    "scientific_name": "Larus michahellis",
+    "english_name": "Yellow-legged Gull",
+    "tr_obs_count": 3981,
+    "inat_taxon_id": 59202,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12831/medium.jpg",
+    "photo_attribution": "(c) JÃ¶rg Hempel, some rights reserved (CC BY-SA), uploaded by JÃ¶rg Hempel"
+  },
+  {
+    "scientific_name": "Corvus cornix",
+    "english_name": "Hooded Crow",
+    "tr_obs_count": 3321,
+    "inat_taxon_id": 144757,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114176979/medium.jpg",
+    "photo_attribution": "(c) hedera.baltica, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Passer domesticus",
+    "english_name": "House Sparrow",
+    "tr_obs_count": 2841,
+    "inat_taxon_id": 13858,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4608133/medium.jpg",
+    "photo_attribution": "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Spilopelia senegalensis",
+    "english_name": "Laughing Dove",
+    "tr_obs_count": 2511,
+    "inat_taxon_id": 1455922,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2951884/medium.jpg",
+    "photo_attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Columba livia",
+    "english_name": "Rock Pigeon",
+    "tr_obs_count": 1932,
+    "inat_taxon_id": 3017,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466776975/medium.jpg",
+    "photo_attribution": "(c) Birds of Gilgit-Baltistan, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Anas platyrhynchos",
+    "english_name": "Mallard",
+    "tr_obs_count": 1701,
+    "inat_taxon_id": 6930,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95268822/medium.jpg",
+    "photo_attribution": "(c) anonymous, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Fringilla coelebs",
+    "english_name": "Common Chaffinch",
+    "tr_obs_count": 1691,
+    "inat_taxon_id": 10070,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151143058/medium.jpg",
+    "photo_attribution": "(c) Jonny Andrews, some rights reserved (CC BY-NC), uploaded by Jonny Andrews"
+  },
+  {
+    "scientific_name": "Phalacrocorax carbo",
+    "english_name": "Great Cormorant",
+    "tr_obs_count": 1644,
+    "inat_taxon_id": 4270,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141367445/medium.jpg",
+    "photo_attribution": "(c) Дмитрий Осипов, some rights reserved (CC BY-NC), uploaded by Дмитрий Осипов"
+  },
+  {
+    "scientific_name": "Ardea cinerea",
+    "english_name": "Grey Heron",
+    "tr_obs_count": 1637,
+    "inat_taxon_id": 4954,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73516715/medium.jpg",
+    "photo_attribution": "(c) Frank Sengpiel, some rights reserved (CC BY), uploaded by Frank Sengpiel"
+  },
+  {
+    "scientific_name": "Streptopelia decaocto",
+    "english_name": "Eurasian Collared-Dove",
+    "tr_obs_count": 1492,
+    "inat_taxon_id": 2969,
+    "photo_url": "https://static.inaturalist.org/photos/61919353/medium.jpeg",
+    "photo_attribution": "(c) Daniel, all rights reserved, uploaded by Daniel"
+  },
+  {
+    "scientific_name": "Chroicocephalus ridibundus",
+    "english_name": "Black-headed Gull",
+    "tr_obs_count": 1492,
+    "inat_taxon_id": 144510,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198109587/medium.jpg",
+    "photo_attribution": "(c) Dmitry Dubikovskiy, some rights reserved (CC BY-NC), uploaded by Dmitry Dubikovskiy"
+  },
+  {
+    "scientific_name": "Pica pica",
+    "english_name": "Eurasian Magpie",
+    "tr_obs_count": 1435,
+    "inat_taxon_id": 891696,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103446096/medium.jpg",
+    "photo_attribution": "(c) Agustín Povedano, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Sturnus vulgaris",
+    "english_name": "European Starling",
+    "tr_obs_count": 1267,
+    "inat_taxon_id": 14850,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32152001/medium.jpg",
+    "photo_attribution": "(c) Fran Wiesner, some rights reserved (CC BY-NC-ND), uploaded by Fran Wiesner"
+  },
+  {
+    "scientific_name": "Garrulus glandarius",
+    "english_name": "Eurasian Jay",
+    "tr_obs_count": 1253,
+    "inat_taxon_id": 8088,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168146456/medium.jpg",
+    "photo_attribution": "(c) Luc Viatour, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Motacilla alba",
+    "english_name": "White Wagtail",
+    "tr_obs_count": 1227,
+    "inat_taxon_id": 13695,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39786089/medium.jpg",
+    "photo_attribution": "(c) ZTSurvival, some rights reserved (CC BY-NC), uploaded by ZTSurvival"
+  },
+  {
+    "scientific_name": "Parus major",
+    "english_name": "Great Tit",
+    "tr_obs_count": 1200,
+    "inat_taxon_id": 203153,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340613122/medium.jpg",
+    "photo_attribution": "(c) Oscar Valencoso - Salomé Planas, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Fulica atra",
+    "english_name": "Eurasian Coot",
+    "tr_obs_count": 1175,
+    "inat_taxon_id": 482,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123574818/medium.jpg",
+    "photo_attribution": "(c) Wei Li Jiang, some rights reserved (CC BY-NC), uploaded by Wei Li Jiang"
+  },
+  {
+    "scientific_name": "Galerida cristata",
+    "english_name": "Crested Lark",
+    "tr_obs_count": 1125,
+    "inat_taxon_id": 578607,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61326230/medium.jpg",
+    "photo_attribution": "(c) Koshy Koshy, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Hirundo rustica",
+    "english_name": "Barn Swallow",
+    "tr_obs_count": 1098,
+    "inat_taxon_id": 11901,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122469139/medium.jpg",
+    "photo_attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings"
+  },
+  {
+    "scientific_name": "Ciconia ciconia",
+    "english_name": "White Stork",
+    "tr_obs_count": 1081,
+    "inat_taxon_id": 4733,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269104502/medium.jpg",
+    "photo_attribution": "(c) xulescu_g, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Coloeus monedula",
+    "english_name": "Eurasian Jackdaw",
+    "tr_obs_count": 993,
+    "inat_taxon_id": 336399,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189714380/medium.jpg",
+    "photo_attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings"
+  },
+  {
+    "scientific_name": "Egretta garzetta",
+    "english_name": "Little Egret",
+    "tr_obs_count": 896,
+    "inat_taxon_id": 4943,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205293169/medium.jpg",
+    "photo_attribution": "(c) Bengt Nyman, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Lanius collurio",
+    "english_name": "Red-backed Shrike",
+    "tr_obs_count": 874,
+    "inat_taxon_id": 12038,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127743790/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Buteo buteo",
+    "english_name": "Common Buzzard",
+    "tr_obs_count": 871,
+    "inat_taxon_id": 204472,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457121231/medium.jpg",
+    "photo_attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab"
+  },
+  {
+    "scientific_name": "Buteo rufinus",
+    "english_name": "Long-legged Buzzard",
+    "tr_obs_count": 852,
+    "inat_taxon_id": 5192,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359224284/medium.jpg",
+    "photo_attribution": "(c) Константин Шатилов, some rights reserved (CC BY), uploaded by Константин Шатилов"
+  },
+  {
+    "scientific_name": "Pycnonotus xanthopygos",
+    "english_name": "White-spectacled Bulbul",
+    "tr_obs_count": 831,
+    "inat_taxon_id": 14600,
+    "photo_url": "https://static.inaturalist.org/photos/48534840/medium.jpg",
+    "photo_attribution": "(c) Leonard Worthington, all rights reserved, uploaded by Leonard Worthington"
+  },
+  {
+    "scientific_name": "Erithacus rubecula",
+    "english_name": "European Robin",
+    "tr_obs_count": 824,
+    "inat_taxon_id": 13094,
+    "photo_url": "https://static.inaturalist.org/photos/331946615/medium.jpeg",
+    "photo_attribution": "(c) Jakob W., all rights reserved, uploaded by Jakob W."
+  },
+  {
+    "scientific_name": "Circus aeruginosus",
+    "english_name": "Western Marsh Harrier",
+    "tr_obs_count": 813,
+    "inat_taxon_id": 5173,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113786815/medium.jpg",
+    "photo_attribution": "(c) Radovan Václav, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Turdus merula",
+    "english_name": "Eurasian Blackbird",
+    "tr_obs_count": 799,
+    "inat_taxon_id": 12716,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356885346/medium.jpg",
+    "photo_attribution": "(c) Luiz Lapa, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Phoenicurus ochruros",
+    "english_name": "Black Redstart",
+    "tr_obs_count": 798,
+    "inat_taxon_id": 13000,
+    "photo_url": "https://static.inaturalist.org/photos/120990680/medium.jpeg",
+    "photo_attribution": "(c) David Roche, all rights reserved, uploaded by David Roche"
+  },
+  {
+    "scientific_name": "Psittacula krameri",
+    "english_name": "Rose-ringed Parakeet",
+    "tr_obs_count": 789,
+    "inat_taxon_id": 18911,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2035460/medium.jpg",
+    "photo_attribution": "(c) Mousam Ray, some rights reserved (CC BY-NC), uploaded by Mousam Ray"
+  },
+  {
+    "scientific_name": "Carduelis carduelis",
+    "english_name": "European Goldfinch",
+    "tr_obs_count": 717,
+    "inat_taxon_id": 9398,
+    "photo_url": "https://static.inaturalist.org/photos/61457230/medium.jpg",
+    "photo_attribution": "(c) Paul, all rights reserved, uploaded by Paul"
+  },
+  {
+    "scientific_name": "Phoenicopterus roseus",
+    "english_name": "Greater Flamingo",
+    "tr_obs_count": 704,
+    "inat_taxon_id": 73222,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187242272/medium.jpg",
+    "photo_attribution": "(c) cog2022, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Phylloscopus collybita",
+    "english_name": "Common Chiffchaff",
+    "tr_obs_count": 697,
+    "inat_taxon_id": 117016,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232289336/medium.jpg",
+    "photo_attribution": "(c) Mikhail Ezdakov, some rights reserved (CC BY-NC), uploaded by Mikhail Ezdakov"
+  },
+  {
+    "scientific_name": "Oenanthe oenanthe",
+    "english_name": "Northern Wheatear",
+    "tr_obs_count": 678,
+    "inat_taxon_id": 12822,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474823072/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Gulosus aristotelis",
+    "english_name": "European Shag",
+    "tr_obs_count": 663,
+    "inat_taxon_id": 1289604,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53779299/medium.jpg",
+    "photo_attribution": "(c) Tony, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Gallinula chloropus",
+    "english_name": "Eurasian Moorhen",
+    "tr_obs_count": 653,
+    "inat_taxon_id": 201282,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638198544/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Microcarbo pygmaeus",
+    "english_name": "Pygmy Cormorant",
+    "tr_obs_count": 650,
+    "inat_taxon_id": 979813,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48978906/medium.jpg",
+    "photo_attribution": "(c) ward123, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Muscicapa striata",
+    "english_name": "Spotted Flycatcher",
+    "tr_obs_count": 616,
+    "inat_taxon_id": 12971,
+    "photo_url": "https://static.inaturalist.org/photos/9066136/medium.jpg",
+    "photo_attribution": "(c) Arnt Kvinnesland, all rights reserved"
+  },
+  {
+    "scientific_name": "Podiceps cristatus",
+    "english_name": "Great Crested Grebe",
+    "tr_obs_count": 603,
+    "inat_taxon_id": 4208,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556162413/medium.jpg",
+    "photo_attribution": "(c) caroline legg, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Acridotheres tristis",
+    "english_name": "Common Myna",
+    "tr_obs_count": 575,
+    "inat_taxon_id": 204454,
+    "photo_url": "https://static.inaturalist.org/photos/354943417/medium.jpg",
+    "photo_attribution": "(c) Paul, all rights reserved, uploaded by Paul"
+  },
+  {
+    "scientific_name": "Oenanthe melanoleuca",
+    "english_name": "Eastern Black-eared Wheatear",
+    "tr_obs_count": 558,
+    "inat_taxon_id": 1286971,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1867257/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Sitta neumayer",
+    "english_name": "Western Rock Nuthatch",
+    "tr_obs_count": 555,
+    "inat_taxon_id": 14811,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570505181/medium.jpg",
+    "photo_attribution": "(c) David F. Belmonte, some rights reserved (CC BY), uploaded by David F. Belmonte"
+  },
+  {
+    "scientific_name": "Tadorna ferruginea",
+    "english_name": "Ruddy Shelduck",
+    "tr_obs_count": 554,
+    "inat_taxon_id": 7068,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118676181/medium.jpg",
+    "photo_attribution": "(c) egorbirder, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Emberiza calandra",
+    "english_name": "Corn Bunting",
+    "tr_obs_count": 551,
+    "inat_taxon_id": 145291,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487246494/medium.jpg",
+    "photo_attribution": "(c) Charles J. Sharp, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Falco tinnunculus",
+    "english_name": "Eurasian Kestrel",
+    "tr_obs_count": 539,
+    "inat_taxon_id": 472766,
+    "photo_url": "https://static.inaturalist.org/photos/102159756/medium.jpg",
+    "photo_attribution": "(c) Sriram Reddy, all rights reserved, uploaded by Sriram Reddy"
+  },
+  {
+    "scientific_name": "Himantopus himantopus",
+    "english_name": "Black-winged Stilt",
+    "tr_obs_count": 527,
+    "inat_taxon_id": 4835,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20455456/medium.jpg",
+    "photo_attribution": "(c) Paolo Zucca, some rights reserved (CC BY), uploaded by Paolo Zucca"
+  },
+  {
+    "scientific_name": "Tachybaptus ruficollis",
+    "english_name": "Little Grebe",
+    "tr_obs_count": 504,
+    "inat_taxon_id": 4237,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194462197/medium.jpg",
+    "photo_attribution": "(c) jjulio2000, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Upupa epops",
+    "english_name": "Common Hoopoe",
+    "tr_obs_count": 486,
+    "inat_taxon_id": 20969,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60494705/medium.jpg",
+    "photo_attribution": "(c) Andrej Chudý, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Chloris chloris",
+    "english_name": "European Greenfinch",
+    "tr_obs_count": 473,
+    "inat_taxon_id": 145360,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61258110/medium.jpg",
+    "photo_attribution": "(c) Martin Kunz, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Saxicola rubicola",
+    "english_name": "European Stonechat",
+    "tr_obs_count": 467,
+    "inat_taxon_id": 201192,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393828349/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Motacilla flava",
+    "english_name": "Western Yellow Wagtail",
+    "tr_obs_count": 466,
+    "inat_taxon_id": 204545,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393839170/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Psittacula eupatria",
+    "english_name": "Alexandrine Parakeet",
+    "tr_obs_count": 458,
+    "inat_taxon_id": 18904,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61055458/medium.jpeg",
+    "photo_attribution": "(c) jageshwerverma, some rights reserved (CC BY-NC), uploaded by jageshwerverma"
+  },
+  {
+    "scientific_name": "Alcedo atthis",
+    "english_name": "Common Kingfisher",
+    "tr_obs_count": 454,
+    "inat_taxon_id": 2599,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61266631/medium.jpg",
+    "photo_attribution": "(c) Mark Kilner, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Athene noctua",
+    "english_name": "Little Owl",
+    "tr_obs_count": 450,
+    "inat_taxon_id": 19998,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238739562/medium.jpg",
+    "photo_attribution": "(c) Javisa Hun, some rights reserved (CC BY-NC), uploaded by Javisa Hun"
+  },
+  {
+    "scientific_name": "Anas crecca",
+    "english_name": "Green-winged Teal",
+    "tr_obs_count": 441,
+    "inat_taxon_id": 6937,
+    "photo_url": "https://static.inaturalist.org/photos/112626129/medium.jpg",
+    "photo_attribution": "(c) Juan Miguel Artigas Azas, all rights reserved, uploaded by Juan Miguel Artigas Azas"
+  },
+  {
+    "scientific_name": "Merops apiaster",
+    "english_name": "European Bee-eater",
+    "tr_obs_count": 436,
+    "inat_taxon_id": 2191,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70043412/medium.jpeg",
+    "photo_attribution": "(c) brugorraiztelefonicanet, some rights reserved (CC BY-NC), uploaded by brugorraiztelefonicanet"
+  },
+  {
+    "scientific_name": "Aythya ferina",
+    "english_name": "Common Pochard",
+    "tr_obs_count": 434,
+    "inat_taxon_id": 7045,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355915419/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Calidris pugnax",
+    "english_name": "Ruff",
+    "tr_obs_count": 408,
+    "inat_taxon_id": 339593,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60599329/medium.jpg",
+    "photo_attribution": "(c) Frans Vandewalle, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Phylloscopus trochilus",
+    "english_name": "Willow Warbler",
+    "tr_obs_count": 406,
+    "inat_taxon_id": 117055,
+    "photo_url": "https://static.inaturalist.org/photos/436827882/medium.jpeg",
+    "photo_attribution": "(c) Maritina Chleiounaki, all rights reserved, uploaded by Maritina Chleiounaki"
+  },
+  {
+    "scientific_name": "Motacilla cinerea",
+    "english_name": "Grey Wagtail",
+    "tr_obs_count": 404,
+    "inat_taxon_id": 13688,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/849468/medium.jpg",
+    "photo_attribution": "(c) kellyr115, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Passer montanus",
+    "english_name": "Eurasian Tree Sparrow",
+    "tr_obs_count": 396,
+    "inat_taxon_id": 13851,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165351252/medium.jpg",
+    "photo_attribution": "(c) Дмитрий Осипов, some rights reserved (CC BY-NC), uploaded by Дмитрий Осипов"
+  },
+  {
+    "scientific_name": "Accipiter nisus",
+    "english_name": "Eurasian Sparrowhawk",
+    "tr_obs_count": 391,
+    "inat_taxon_id": 5106,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60499639/medium.jpg",
+    "photo_attribution": "(c) john.purvis, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Linaria cannabina",
+    "english_name": "Eurasian Linnet",
+    "tr_obs_count": 381,
+    "inat_taxon_id": 558634,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447125732/medium.jpg",
+    "photo_attribution": "(c) Samuel Beyertt, some rights reserved (CC BY-NC), uploaded by Samuel Beyertt"
+  },
+  {
+    "scientific_name": "Circaetus gallicus",
+    "english_name": "Short-toed Snake-Eagle",
+    "tr_obs_count": 380,
+    "inat_taxon_id": 5242,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40950147/medium.jpg",
+    "photo_attribution": "(c) Vijay Vanaparthy, some rights reserved (CC BY), uploaded by Vijay Vanaparthy"
+  },
+  {
+    "scientific_name": "Cyanistes caeruleus",
+    "english_name": "Eurasian Blue Tit",
+    "tr_obs_count": 369,
+    "inat_taxon_id": 144849,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41677354/medium.jpeg",
+    "photo_attribution": "(c) rorygardner79, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Anser anser",
+    "english_name": "Greylag Goose",
+    "tr_obs_count": 366,
+    "inat_taxon_id": 7018,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61334030/medium.jpg",
+    "photo_attribution": "(c) Frans Vandewalle, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Oenanthe isabellina",
+    "english_name": "Isabelline Wheatear",
+    "tr_obs_count": 365,
+    "inat_taxon_id": 12837,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280979920/medium.jpeg",
+    "photo_attribution": "no rights reserved, uploaded by Лариса Артемьева"
+  },
+  {
+    "scientific_name": "Tringa glareola",
+    "english_name": "Wood Sandpiper",
+    "tr_obs_count": 363,
+    "inat_taxon_id": 3888,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8758782/medium.jpg",
+    "photo_attribution": "(c) Saurabh Agrawal, some rights reserved (CC BY-NC), uploaded by Saurabh Agrawal"
+  },
+  {
+    "scientific_name": "Ciconia nigra",
+    "english_name": "Black Stork",
+    "tr_obs_count": 363,
+    "inat_taxon_id": 4736,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464130573/medium.jpg",
+    "photo_attribution": "(c) Zinogre, some rights reserved (CC BY-SA), uploaded by Zinogre"
+  },
+  {
+    "scientific_name": "Larus armenicus",
+    "english_name": "Armenian Gull",
+    "tr_obs_count": 360,
+    "inat_taxon_id": 144523,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211807500/medium.jpg",
+    "photo_attribution": "(c) Ilya Burylov, some rights reserved (CC BY-NC), uploaded by Ilya Burylov"
+  },
+  {
+    "scientific_name": "Ardeola ralloides",
+    "english_name": "Squacco Heron",
+    "tr_obs_count": 347,
+    "inat_taxon_id": 4994,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31944/medium.jpg",
+    "photo_attribution": "(c) Ian White, some rights reserved (CC BY-ND)"
+  },
+  {
+    "scientific_name": "Ichthyaetus melanocephalus",
+    "english_name": "Mediterranean Gull",
+    "tr_obs_count": 341,
+    "inat_taxon_id": 144517,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58917758/medium.jpg",
+    "photo_attribution": "(c) Ján Svetlík, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Ardea alba",
+    "english_name": "Great Egret",
+    "tr_obs_count": 335,
+    "inat_taxon_id": 144455,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56653891/medium.jpg",
+    "photo_attribution": "(c) daverowe, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Tachymarptis melba",
+    "english_name": "Alpine Swift",
+    "tr_obs_count": 333,
+    "inat_taxon_id": 72516,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189480813/medium.jpg",
+    "photo_attribution": "no rights reserved, uploaded by Paulo Caseirito"
+  },
+  {
+    "scientific_name": "Cecropis rufula",
+    "english_name": "European Red-rumped Swallow",
+    "tr_obs_count": 333,
+    "inat_taxon_id": 1584768,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181691088/medium.jpg",
+    "photo_attribution": "(c) Thijs Valkenburg, some rights reserved (CC BY-NC), uploaded by Thijs Valkenburg"
+  },
+  {
+    "scientific_name": "Thinornis dubius",
+    "english_name": "Little Ringed Plover",
+    "tr_obs_count": 332,
+    "inat_taxon_id": 1580336,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70651798/medium.jpg",
+    "photo_attribution": "(c) xulescu_g, some rights reserved (CC BY-SA), uploaded by xulescu_g"
+  },
+  {
+    "scientific_name": "Actitis hypoleucos",
+    "english_name": "Common Sandpiper",
+    "tr_obs_count": 328,
+    "inat_taxon_id": 3978,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405355875/medium.jpg",
+    "photo_attribution": "(c) Sergey Pisarevskiy, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Aegithalos caudatus",
+    "english_name": "Long-tailed Tit",
+    "tr_obs_count": 320,
+    "inat_taxon_id": 7278,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115550098/medium.jpg",
+    "photo_attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC), uploaded by Luca Boscain"
+  },
+  {
+    "scientific_name": "Corvus corax",
+    "english_name": "Common Raven",
+    "tr_obs_count": 316,
+    "inat_taxon_id": 8010,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54389687/medium.jpg",
+    "photo_attribution": "(c) arbyreed, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Delichon urbicum",
+    "english_name": "Western House Martin",
+    "tr_obs_count": 313,
+    "inat_taxon_id": 64705,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370662370/medium.jpg",
+    "photo_attribution": "(c) Thomas Landgren, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Tringa ochropus",
+    "english_name": "Green Sandpiper",
+    "tr_obs_count": 308,
+    "inat_taxon_id": 3885,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262067607/medium.jpg",
+    "photo_attribution": "(c) Gabi Rusu, some rights reserved (CC BY-NC), uploaded by Gabi Rusu"
+  },
+  {
+    "scientific_name": "Dendrocopos syriacus",
+    "english_name": "Syrian Woodpecker",
+    "tr_obs_count": 307,
+    "inat_taxon_id": 17867,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96089429/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Puffinus yelkouan",
+    "english_name": "Yelkouan Shearwater",
+    "tr_obs_count": 306,
+    "inat_taxon_id": 4109,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140249969/medium.jpeg",
+    "photo_attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult"
+  },
+  {
+    "scientific_name": "Periparus ater",
+    "english_name": "Coal Tit",
+    "tr_obs_count": 304,
+    "inat_taxon_id": 144823,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436734934/medium.jpg",
+    "photo_attribution": "(c) Luiz Lapa, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Corvus frugilegus",
+    "english_name": "Rook",
+    "tr_obs_count": 293,
+    "inat_taxon_id": 8029,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62108568/medium.jpg",
+    "photo_attribution": "(c) Hasan Karagülmez, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Sylvia atricapilla",
+    "english_name": "Eurasian Blackcap",
+    "tr_obs_count": 277,
+    "inat_taxon_id": 15282,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187041112/medium.jpg",
+    "photo_attribution": "(c) Marina Ribeiro, some rights reserved (CC BY-NC), uploaded by Marina Ribeiro"
+  },
+  {
+    "scientific_name": "Ardea purpurea",
+    "english_name": "Purple Heron",
+    "tr_obs_count": 275,
+    "inat_taxon_id": 4951,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278940859/medium.jpg",
+    "photo_attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC), uploaded by Uday Agashe"
+  },
+  {
+    "scientific_name": "Plegadis falcinellus",
+    "english_name": "Glossy Ibis",
+    "tr_obs_count": 272,
+    "inat_taxon_id": 3756,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247976267/medium.jpg",
+    "photo_attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC), uploaded by Marc Henrion"
+  },
+  {
+    "scientific_name": "Pelecanus crispus",
+    "english_name": "Dalmatian Pelican",
+    "tr_obs_count": 269,
+    "inat_taxon_id": 4333,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466241273/medium.jpeg",
+    "photo_attribution": "(c) David F. Belmonte, some rights reserved (CC BY), uploaded by David F. Belmonte"
+  },
+  {
+    "scientific_name": "Iduna pallida",
+    "english_name": "Eastern Olivaceous Warbler",
+    "tr_obs_count": 263,
+    "inat_taxon_id": 201180,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1358151/medium.jpg",
+    "photo_attribution": "(c) Ján Svetlík, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Luscinia megarhynchos",
+    "english_name": "Common Nightingale",
+    "tr_obs_count": 257,
+    "inat_taxon_id": 13079,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389920621/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Vanellus spinosus",
+    "english_name": "Spur-winged Lapwing",
+    "tr_obs_count": 254,
+    "inat_taxon_id": 4866,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762430166/medium.jpg",
+    "photo_attribution": "(c) Li Jianong, some rights reserved (CC BY-NC), uploaded by Li Jianong"
+  },
+  {
+    "scientific_name": "Apus apus",
+    "english_name": "Common Swift",
+    "tr_obs_count": 251,
+    "inat_taxon_id": 6638,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40612214/medium.jpg",
+    "photo_attribution": "(c) Алексей Эбель, some rights reserved (CC BY-NC), uploaded by Алексей Эбель"
+  },
+  {
+    "scientific_name": "Serinus serinus",
+    "english_name": "European Serin",
+    "tr_obs_count": 251,
+    "inat_taxon_id": 9236,
+    "photo_url": "https://static.inaturalist.org/photos/568293176/medium.jpg",
+    "photo_attribution": "(c) Giuseppe Citino, all rights reserved, uploaded by Giuseppe Citino"
+  },
+  {
+    "scientific_name": "Spatula clypeata",
+    "english_name": "Northern Shoveler",
+    "tr_obs_count": 251,
+    "inat_taxon_id": 558438,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336986640/medium.jpg",
+    "photo_attribution": "(c) silvertop41, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Passer hispaniolensis",
+    "english_name": "Spanish Sparrow",
+    "tr_obs_count": 248,
+    "inat_taxon_id": 13854,
+    "photo_url": "https://static.inaturalist.org/photos/65058252/medium.jpg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Melophus melanocephalus",
+    "english_name": "Black-headed Bunting",
+    "tr_obs_count": 247,
+    "inat_taxon_id": 1720219,
+    "photo_url": "https://static.inaturalist.org/photos/65056959/medium.jpg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Netta rufina",
+    "english_name": "Red-crested Pochard",
+    "tr_obs_count": 245,
+    "inat_taxon_id": 7122,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458515851/medium.jpg",
+    "photo_attribution": "(c) Diego González Dopico, some rights reserved (CC BY), uploaded by Diego González Dopico"
+  },
+  {
+    "scientific_name": "Acrocephalus scirpaceus",
+    "english_name": "Common Reed Warbler",
+    "tr_obs_count": 244,
+    "inat_taxon_id": 204455,
+    "photo_url": "https://static.inaturalist.org/photos/259863193/medium.jpg",
+    "photo_attribution": "(c) Tiago Guerreiro, all rights reserved, uploaded by Tiago Guerreiro"
+  },
+  {
+    "scientific_name": "Sterna hirundo",
+    "english_name": "Common Tern",
+    "tr_obs_count": 243,
+    "inat_taxon_id": 4450,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144056225/medium.jpg",
+    "photo_attribution": "(c) Kentish Plumber, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Saxicola rubetra",
+    "english_name": "Whinchat",
+    "tr_obs_count": 239,
+    "inat_taxon_id": 12908,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64026043/medium.jpeg",
+    "photo_attribution": "(c) Mourad Harzallah, some rights reserved (CC BY), uploaded by Mourad Harzallah"
+  },
+  {
+    "scientific_name": "Nycticorax nycticorax",
+    "english_name": "Black-crowned Night Heron",
+    "tr_obs_count": 238,
+    "inat_taxon_id": 4981,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49357930/medium.jpg",
+    "photo_attribution": "no rights reserved, uploaded by Kyle Nessen"
+  },
+  {
+    "scientific_name": "Lanius senator",
+    "english_name": "Woodchat Shrike",
+    "tr_obs_count": 236,
+    "inat_taxon_id": 12039,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376219537/medium.jpeg",
+    "photo_attribution": "(c) naturpel, some rights reserved (CC BY-NC), uploaded by naturpel"
+  },
+  {
+    "scientific_name": "Curruca curruca",
+    "english_name": "Lesser Whitethroat",
+    "tr_obs_count": 235,
+    "inat_taxon_id": 1289484,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198608809/medium.jpg",
+    "photo_attribution": "(c) Евгений Гурьевских, some rights reserved (CC BY-NC), uploaded by Евгений Гурьевских"
+  },
+  {
+    "scientific_name": "Lanius nubicus",
+    "english_name": "Masked Shrike",
+    "tr_obs_count": 234,
+    "inat_taxon_id": 12023,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118443879/medium.jpg",
+    "photo_attribution": "(c) Len Worthington, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Tringa totanus",
+    "english_name": "Common Redshank",
+    "tr_obs_count": 233,
+    "inat_taxon_id": 3879,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52766331/medium.jpg",
+    "photo_attribution": "(c) Frans Vandewalle, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Podiceps nigricollis",
+    "english_name": "Eared Grebe",
+    "tr_obs_count": 231,
+    "inat_taxon_id": 4205,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1936398/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Monticola solitarius",
+    "english_name": "Blue Rock-Thrush",
+    "tr_obs_count": 229,
+    "inat_taxon_id": 13141,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247607732/medium.jpg",
+    "photo_attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC), uploaded by Pavel Shukov"
+  },
+  {
+    "scientific_name": "Vanellus vanellus",
+    "english_name": "Northern Lapwing",
+    "tr_obs_count": 226,
+    "inat_taxon_id": 4857,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96099602/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Clanga pomarina",
+    "english_name": "Lesser Spotted Eagle",
+    "tr_obs_count": 226,
+    "inat_taxon_id": 201033,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300371533/medium.jpeg",
+    "photo_attribution": "(c) zametnya, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Phoenicurus phoenicurus",
+    "english_name": "Common Redstart",
+    "tr_obs_count": 225,
+    "inat_taxon_id": 12992,
+    "photo_url": "https://static.inaturalist.org/photos/131227002/medium.jpeg",
+    "photo_attribution": "(c) Лазарус Лонг, all rights reserved, uploaded by Лазарус Лонг"
+  },
+  {
+    "scientific_name": "Calidris minuta",
+    "english_name": "Little Stint",
+    "tr_obs_count": 217,
+    "inat_taxon_id": 3838,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29188802/medium.jpg",
+    "photo_attribution": "(c) Данилова Валерия, some rights reserved (CC BY-NC), uploaded by Данилова Валерия"
+  },
+  {
+    "scientific_name": "Turdus philomelos",
+    "english_name": "Song Thrush",
+    "tr_obs_count": 211,
+    "inat_taxon_id": 12748,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61267397/medium.jpg",
+    "photo_attribution": "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Anarhynchus alexandrinus",
+    "english_name": "Kentish Plover",
+    "tr_obs_count": 193,
+    "inat_taxon_id": 1505620,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379996503/medium.jpg",
+    "photo_attribution": "(c) Szymon Bzoma, some rights reserved (CC BY-NC), uploaded by Szymon Bzoma"
+  },
+  {
+    "scientific_name": "Ardea ibis",
+    "english_name": "Western Cattle-Egret",
+    "tr_obs_count": 192,
+    "inat_taxon_id": 411086,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278764160/medium.jpg",
+    "photo_attribution": "(c) Алексей Сизов, some rights reserved (CC BY-NC), uploaded by Алексей Сизов"
+  },
+  {
+    "scientific_name": "Ficedula albicollis",
+    "english_name": "Collared Flycatcher",
+    "tr_obs_count": 190,
+    "inat_taxon_id": 13133,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28506485/medium.jpg",
+    "photo_attribution": "(c) ruzovdmitry, some rights reserved (CC BY-NC), uploaded by ruzovdmitry"
+  },
+  {
+    "scientific_name": "Petronia petronia",
+    "english_name": "Rock Sparrow",
+    "tr_obs_count": 186,
+    "inat_taxon_id": 14076,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7408820/medium.jpeg",
+    "photo_attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY), uploaded by Ani Sarkisyan"
+  },
+  {
+    "scientific_name": "Gallinago gallinago",
+    "english_name": "Common Snipe",
+    "tr_obs_count": 186,
+    "inat_taxon_id": 318836,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323397/medium.jpg",
+    "photo_attribution": "(c) Agustín Povedano, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Falco subbuteo",
+    "english_name": "Eurasian Hobby",
+    "tr_obs_count": 184,
+    "inat_taxon_id": 4643,
+    "photo_url": "https://static.inaturalist.org/photos/127170560/medium.jpg",
+    "photo_attribution": "(c) Татьяна Спицына, all rights reserved, uploaded by Татьяна Спицына"
+  },
+  {
+    "scientific_name": "Curruca melanocephala",
+    "english_name": "Sardinian Warbler",
+    "tr_obs_count": 182,
+    "inat_taxon_id": 1289472,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556159344/medium.jpg",
+    "photo_attribution": "(c) Agustín Povedano, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Milvus migrans",
+    "english_name": "Black Kite",
+    "tr_obs_count": 178,
+    "inat_taxon_id": 5268,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158802479/medium.jpg",
+    "photo_attribution": "no rights reserved, uploaded by Joshua S. Martin"
+  },
+  {
+    "scientific_name": "Curruca communis",
+    "english_name": "Greater Whitethroat",
+    "tr_obs_count": 176,
+    "inat_taxon_id": 1289470,
+    "photo_url": "https://static.inaturalist.org/photos/65504719/medium.jpeg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Nannus troglodytes",
+    "english_name": "Eurasian Wren",
+    "tr_obs_count": 176,
+    "inat_taxon_id": 1720028,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123587461/medium.jpg",
+    "photo_attribution": "(c) William Stephens, some rights reserved (CC BY), uploaded by William Stephens"
+  },
+  {
+    "scientific_name": "Pelecanus onocrotalus",
+    "english_name": "Great White Pelican",
+    "tr_obs_count": 175,
+    "inat_taxon_id": 4327,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114441448/medium.jpg",
+    "photo_attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC), uploaded by Luca Boscain"
+  },
+  {
+    "scientific_name": "Coracias garrulus",
+    "english_name": "European Roller",
+    "tr_obs_count": 168,
+    "inat_taxon_id": 2266,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100389614/medium.jpg",
+    "photo_attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Columba palumbus",
+    "english_name": "Common Wood-Pigeon",
+    "tr_obs_count": 166,
+    "inat_taxon_id": 3048,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108521205/medium.jpg",
+    "photo_attribution": "(c) hedera.baltica, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Melanocorypha calandra",
+    "english_name": "Calandra Lark",
+    "tr_obs_count": 165,
+    "inat_taxon_id": 7367,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96059402/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Neophron percnopterus",
+    "english_name": "Egyptian Vulture",
+    "tr_obs_count": 163,
+    "inat_taxon_id": 5361,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59184907/medium.jpg",
+    "photo_attribution": "(c) Srihari Kulkarni, some rights reserved (CC BY-ND)"
+  },
+  {
+    "scientific_name": "Cairina moschata",
+    "english_name": "Muscovy Duck",
+    "tr_obs_count": 160,
+    "inat_taxon_id": 7120,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54389963/medium.jpg",
+    "photo_attribution": "(c) Bernard DUPONT, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Lanius minor",
+    "english_name": "Lesser Grey Shrike",
+    "tr_obs_count": 160,
+    "inat_taxon_id": 12054,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1916826/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Pernis apivorus",
+    "english_name": "European Honey-buzzard",
+    "tr_obs_count": 159,
+    "inat_taxon_id": 5325,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/142311675/medium.jpg",
+    "photo_attribution": "(c) vyatka, some rights reserved (CC BY-NC), uploaded by vyatka"
+  },
+  {
+    "scientific_name": "Tringa nebularia",
+    "english_name": "Common Greenshank",
+    "tr_obs_count": 158,
+    "inat_taxon_id": 3878,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52660452/medium.jpg",
+    "photo_attribution": "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Tadorna tadorna",
+    "english_name": "Common Shelduck",
+    "tr_obs_count": 156,
+    "inat_taxon_id": 7067,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392382609/medium.jpg",
+    "photo_attribution": "(c) thegreatdodo, some rights reserved (CC BY-NC), uploaded by thegreatdodo"
+  },
+  {
+    "scientific_name": "Oenanthe finschii",
+    "english_name": "Finsch's Wheatear",
+    "tr_obs_count": 155,
+    "inat_taxon_id": 12828,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117210187/medium.jpeg",
+    "photo_attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová"
+  },
+  {
+    "scientific_name": "Recurvirostra avosetta",
+    "english_name": "Pied Avocet",
+    "tr_obs_count": 153,
+    "inat_taxon_id": 4883,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323031909/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Streptopelia turtur",
+    "english_name": "European Turtle-Dove",
+    "tr_obs_count": 151,
+    "inat_taxon_id": 2938,
+    "photo_url": "https://static.inaturalist.org/photos/174708442/medium.jpg",
+    "photo_attribution": "(c) gernotkunz, all rights reserved, uploaded by gernotkunz"
+  },
+  {
+    "scientific_name": "Eremophila alpestris",
+    "english_name": "Horned Lark",
+    "tr_obs_count": 151,
+    "inat_taxon_id": 7294,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183478476/medium.jpg",
+    "photo_attribution": "(c) Pat Farris, some rights reserved (CC BY), uploaded by Pat Farris"
+  },
+  {
+    "scientific_name": "Turdus viscivorus",
+    "english_name": "Mistle Thrush",
+    "tr_obs_count": 151,
+    "inat_taxon_id": 12735,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203268068/medium.jpg",
+    "photo_attribution": "(c) Luca Ghiraldi, some rights reserved (CC BY-NC), uploaded by Luca Ghiraldi"
+  },
+  {
+    "scientific_name": "Chroicocephalus genei",
+    "english_name": "Slender-billed Gull",
+    "tr_obs_count": 151,
+    "inat_taxon_id": 144501,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118507839/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Chlidonias hybrida",
+    "english_name": "Whiskered Tern",
+    "tr_obs_count": 150,
+    "inat_taxon_id": 62148,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461663650/medium.jpeg",
+    "photo_attribution": "(c) Daniel Eugenio Pérez Garrido, some rights reserved (CC BY-NC), uploaded by Daniel Eugenio Pérez Garrido"
+  },
+  {
+    "scientific_name": "Acrocephalus arundinaceus",
+    "english_name": "Great Reed Warbler",
+    "tr_obs_count": 150,
+    "inat_taxon_id": 204456,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96239875/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Aegypius monachus",
+    "english_name": "Cinereous Vulture",
+    "tr_obs_count": 148,
+    "inat_taxon_id": 5382,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192396793/medium.jpeg",
+    "photo_attribution": "(c) rociomar, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Emberiza cirlus",
+    "english_name": "Cirl Bunting",
+    "tr_obs_count": 148,
+    "inat_taxon_id": 9192,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52767308/medium.jpg",
+    "photo_attribution": "(c) Paco Gómez, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Thalasseus sandvicensis",
+    "english_name": "Sandwich Tern",
+    "tr_obs_count": 148,
+    "inat_taxon_id": 144541,
+    "photo_url": "https://static.inaturalist.org/photos/58605529/medium.jpg",
+    "photo_attribution": "(c) Steve Raduns, all rights reserved, uploaded by Steve Raduns"
+  },
+  {
+    "scientific_name": "Sitta krueperi",
+    "english_name": "Krüper's Nuthatch",
+    "tr_obs_count": 146,
+    "inat_taxon_id": 14814,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366518731/medium.jpg",
+    "photo_attribution": "(c) Ульяна Лалак, some rights reserved (CC BY), uploaded by Ульяна Лалак"
+  },
+  {
+    "scientific_name": "Anthus pratensis",
+    "english_name": "Meadow Pipit",
+    "tr_obs_count": 140,
+    "inat_taxon_id": 13729,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187679983/medium.jpg",
+    "photo_attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC), uploaded by Valia Pavlou"
+  },
+  {
+    "scientific_name": "Hieraaetus pennatus",
+    "english_name": "Booted Eagle",
+    "tr_obs_count": 137,
+    "inat_taxon_id": 5154,
+    "photo_url": "https://static.inaturalist.org/photos/64937338/medium.jpg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Spatula querquedula",
+    "english_name": "Garganey",
+    "tr_obs_count": 137,
+    "inat_taxon_id": 558429,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188324274/medium.jpg",
+    "photo_attribution": "(c) Ксения Соварцева, some rights reserved (CC BY-NC), uploaded by Ксения Соварцева"
+  },
+  {
+    "scientific_name": "Gelochelidon nilotica",
+    "english_name": "Gull-billed Tern",
+    "tr_obs_count": 136,
+    "inat_taxon_id": 144536,
+    "photo_url": "https://static.inaturalist.org/photos/6869722/medium.jpeg",
+    "photo_attribution": "(c) Andrew Orgill, all rights reserved, uploaded by Andrew Orgill"
+  },
+  {
+    "scientific_name": "Falco peregrinus",
+    "english_name": "Peregrine Falcon",
+    "tr_obs_count": 133,
+    "inat_taxon_id": 4647,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188188183/medium.jpg",
+    "photo_attribution": "(c) nautiboy, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Emberiza hortulana",
+    "english_name": "Ortolan Bunting",
+    "tr_obs_count": 133,
+    "inat_taxon_id": 9196,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14066719/medium.jpg",
+    "photo_attribution": "(c) Tânia Araújo, some rights reserved (CC BY-NC), uploaded by Tânia Araújo"
+  },
+  {
+    "scientific_name": "Calidris alpina",
+    "english_name": "Dunlin",
+    "tr_obs_count": 132,
+    "inat_taxon_id": 3857,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65881975/medium.jpg",
+    "photo_attribution": "(c) Paul Reeves, some rights reserved (CC BY-NC-SA), uploaded by Paul Reeves"
+  },
+  {
+    "scientific_name": "Emberiza cia",
+    "english_name": "Rock Bunting",
+    "tr_obs_count": 130,
+    "inat_taxon_id": 9193,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118077956/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Sitta europaea",
+    "english_name": "Eurasian Nuthatch",
+    "tr_obs_count": 129,
+    "inat_taxon_id": 14824,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98789726/medium.jpg",
+    "photo_attribution": "(c) Frank Vassen, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Alauda arvensis",
+    "english_name": "Eurasian Skylark",
+    "tr_obs_count": 125,
+    "inat_taxon_id": 7347,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7408707/medium.jpeg",
+    "photo_attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY), uploaded by Ani Sarkisyan"
+  },
+  {
+    "scientific_name": "Asio otus",
+    "english_name": "Long-eared Owl",
+    "tr_obs_count": 125,
+    "inat_taxon_id": 20307,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/133553640/medium.jpg",
+    "photo_attribution": "(c) caroline legg, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Chlidonias leucopterus",
+    "english_name": "White-winged Tern",
+    "tr_obs_count": 120,
+    "inat_taxon_id": 4514,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112901711/medium.jpg",
+    "photo_attribution": "(c) Ренат Рахматуллин, some rights reserved (CC BY-NC), uploaded by Ренат Рахматуллин"
+  },
+  {
+    "scientific_name": "Pluvialis squatarola",
+    "english_name": "Black-bellied Plover",
+    "tr_obs_count": 120,
+    "inat_taxon_id": 4892,
+    "photo_url": "https://static.inaturalist.org/photos/10603462/medium.jpg",
+    "photo_attribution": "(c) TroyEcol, all rights reserved, uploaded by TroyEcol"
+  },
+  {
+    "scientific_name": "Dryobates minor",
+    "english_name": "Lesser Spotted Woodpecker",
+    "tr_obs_count": 119,
+    "inat_taxon_id": 792977,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9109/medium.jpg",
+    "photo_attribution": "(c) Sergey Yeliseev, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Platalea leucorodia",
+    "english_name": "Eurasian Spoonbill",
+    "tr_obs_count": 118,
+    "inat_taxon_id": 3731,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8809/medium.jpg",
+    "photo_attribution": "(c) Niranj Vaidyanathan, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Aquila heliaca",
+    "english_name": "Eastern Imperial Eagle",
+    "tr_obs_count": 118,
+    "inat_taxon_id": 5071,
+    "photo_url": "https://static.inaturalist.org/photos/107905028/medium.jpg",
+    "photo_attribution": "(c) Manfred Hesch, all rights reserved, uploaded by Manfred Hesch"
+  },
+  {
+    "scientific_name": "Alectoris chukar",
+    "english_name": "Chukar",
+    "tr_obs_count": 117,
+    "inat_taxon_id": 846,
+    "photo_url": "https://static.inaturalist.org/photos/657374254/medium.jpg",
+    "photo_attribution": "(c) Bob Schallmann, all rights reserved, uploaded by Bob Schallmann"
+  },
+  {
+    "scientific_name": "Emberiza citrinella",
+    "english_name": "Yellowhammer",
+    "tr_obs_count": 117,
+    "inat_taxon_id": 9195,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500177041/medium.jpg",
+    "photo_attribution": "(c) Diego González Dopico, some rights reserved (CC BY), uploaded by Diego González Dopico"
+  },
+  {
+    "scientific_name": "Cygnus olor",
+    "english_name": "Mute Swan",
+    "tr_obs_count": 116,
+    "inat_taxon_id": 6921,
+    "photo_url": "https://static.inaturalist.org/photos/264781420/medium.jpg",
+    "photo_attribution": "(c) Mark Sikking, all rights reserved, uploaded by Mark Sikking"
+  },
+  {
+    "scientific_name": "Anthus campestris",
+    "english_name": "Tawny Pipit",
+    "tr_obs_count": 115,
+    "inat_taxon_id": 13712,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650037342/medium.jpg",
+    "photo_attribution": "(c) Johannes S., some rights reserved (CC BY), uploaded by Johannes S."
+  },
+  {
+    "scientific_name": "Botaurus minutus",
+    "english_name": "Little Bittern",
+    "tr_obs_count": 115,
+    "inat_taxon_id": 1578961,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523072440/medium.jpg",
+    "photo_attribution": "(c) Oleg, some rights reserved (CC BY-NC), uploaded by Oleg"
+  },
+  {
+    "scientific_name": "Prinia lepida",
+    "english_name": "Delicate Prinia",
+    "tr_obs_count": 114,
+    "inat_taxon_id": 1287012,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170963964/medium.jpg",
+    "photo_attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC), uploaded by Avinash Bhagat"
+  },
+  {
+    "scientific_name": "Cettia cetti",
+    "english_name": "Cetti's Warbler",
+    "tr_obs_count": 113,
+    "inat_taxon_id": 116858,
+    "photo_url": "https://static.inaturalist.org/photos/164243191/medium.jpg",
+    "photo_attribution": "(c) Fabrice jullien, all rights reserved, uploaded by Fabrice jullien"
+  },
+  {
+    "scientific_name": "Anthus spinoletta",
+    "english_name": "Water Pipit",
+    "tr_obs_count": 112,
+    "inat_taxon_id": 13713,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3225661/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Charadrius hiaticula",
+    "english_name": "Common Ringed Plover",
+    "tr_obs_count": 106,
+    "inat_taxon_id": 4801,
+    "photo_url": "https://static.inaturalist.org/photos/92749000/medium.jpg",
+    "photo_attribution": "(c) Don-Jean Leandri-Breton, all rights reserved, uploaded by Don-Jean Leandri-Breton"
+  },
+  {
+    "scientific_name": "Certhia brachydactyla",
+    "english_name": "Short-toed Treecreeper",
+    "tr_obs_count": 106,
+    "inat_taxon_id": 7462,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6260571/medium.jpg",
+    "photo_attribution": "(c) Ina Siebert, some rights reserved (CC BY-NC), uploaded by Ina Siebert"
+  },
+  {
+    "scientific_name": "Ptyonoprogne rupestris",
+    "english_name": "Eurasian Crag-Martin",
+    "tr_obs_count": 106,
+    "inat_taxon_id": 144788,
+    "photo_url": "https://static.inaturalist.org/photos/64291747/medium.jpg",
+    "photo_attribution": "(c) sdrov, all rights reserved, uploaded by sdrov"
+  },
+  {
+    "scientific_name": "Otus scops",
+    "english_name": "Eurasian Scops-Owl",
+    "tr_obs_count": 104,
+    "inat_taxon_id": 20244,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32019292/medium.jpg",
+    "photo_attribution": "(c) naturpel, some rights reserved (CC BY-NC), uploaded by naturpel"
+  },
+  {
+    "scientific_name": "Curruca ruppeli",
+    "english_name": "Rüppell's Warbler",
+    "tr_obs_count": 104,
+    "inat_taxon_id": 1289474,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1852352/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Schoeniclus schoeniclus",
+    "english_name": "Reed Bunting",
+    "tr_obs_count": 104,
+    "inat_taxon_id": 1720562,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6119774/medium.jpg",
+    "photo_attribution": "(c) raz1940 et Charlotte, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Aythya nyroca",
+    "english_name": "Ferruginous Duck",
+    "tr_obs_count": 102,
+    "inat_taxon_id": 7055,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6567260/medium.jpg",
+    "photo_attribution": "(c) Martin Mecnarowski, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Panurus biarmicus",
+    "english_name": "Bearded Reedling",
+    "tr_obs_count": 102,
+    "inat_taxon_id": 117000,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393848014/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Spinus spinus",
+    "english_name": "Eurasian Siskin",
+    "tr_obs_count": 102,
+    "inat_taxon_id": 145303,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458846447/medium.jpg",
+    "photo_attribution": "(c) caroline legg, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Larus cachinnans",
+    "english_name": "Caspian Gull",
+    "tr_obs_count": 99,
+    "inat_taxon_id": 4389,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62750826/medium.jpeg",
+    "photo_attribution": "(c) tonipons, some rights reserved (CC BY-NC), uploaded by tonipons"
+  },
+  {
+    "scientific_name": "Apus pallidus",
+    "english_name": "Pallid Swift",
+    "tr_obs_count": 99,
+    "inat_taxon_id": 6643,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189184432/medium.jpg",
+    "photo_attribution": "(c) cog2022, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Aquila chrysaetos",
+    "english_name": "Golden Eagle",
+    "tr_obs_count": 98,
+    "inat_taxon_id": 5074,
+    "photo_url": "https://static.inaturalist.org/photos/168362446/medium.jpg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Numenius arquata",
+    "english_name": "Eurasian Curlew",
+    "tr_obs_count": 97,
+    "inat_taxon_id": 3896,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187467671/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Dendrocopos major",
+    "english_name": "Great Spotted Woodpecker",
+    "tr_obs_count": 97,
+    "inat_taxon_id": 17871,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259132621/medium.jpeg",
+    "photo_attribution": "(c) Elio Giacone, some rights reserved (CC BY-NC), uploaded by Elio Giacone"
+  },
+  {
+    "scientific_name": "Anas acuta",
+    "english_name": "Northern Pintail",
+    "tr_obs_count": 96,
+    "inat_taxon_id": 6933,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353707196/medium.jpg",
+    "photo_attribution": "(c) Matt Felperin, some rights reserved (CC BY), uploaded by Matt Felperin"
+  },
+  {
+    "scientific_name": "Falco naumanni",
+    "english_name": "Lesser Kestrel",
+    "tr_obs_count": 96,
+    "inat_taxon_id": 59845,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294564709/medium.jpeg",
+    "photo_attribution": "(c) Геннадий Дякин, some rights reserved (CC BY-NC), uploaded by Геннадий Дякин"
+  },
+  {
+    "scientific_name": "Acrocephalus schoenobaenus",
+    "english_name": "Sedge Warbler",
+    "tr_obs_count": 94,
+    "inat_taxon_id": 116804,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522886635/medium.jpg",
+    "photo_attribution": "(c) David Kaliss, some rights reserved (CC BY-NC), uploaded by David Kaliss"
+  },
+  {
+    "scientific_name": "Clanga clanga",
+    "english_name": "Greater Spotted Eagle",
+    "tr_obs_count": 94,
+    "inat_taxon_id": 201035,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57957071/medium.jpg",
+    "photo_attribution": "(c) swati kulkarni, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Aythya fuligula",
+    "english_name": "Tufted Duck",
+    "tr_obs_count": 90,
+    "inat_taxon_id": 7046,
+    "photo_url": "https://static.inaturalist.org/photos/178261181/medium.jpeg",
+    "photo_attribution": "(c) Oliver Drescher, all rights reserved, uploaded by Oliver Drescher"
+  },
+  {
+    "scientific_name": "Emberiza caesia",
+    "english_name": "Cretzschmar's Bunting",
+    "tr_obs_count": 90,
+    "inat_taxon_id": 9211,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1939353/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Coccothraustes coccothraustes",
+    "english_name": "Hawfinch",
+    "tr_obs_count": 90,
+    "inat_taxon_id": 9801,
+    "photo_url": "https://static.inaturalist.org/photos/188331058/medium.jpg",
+    "photo_attribution": "(c) Vladimir Ovchinnikov, all rights reserved, uploaded by Vladimir Ovchinnikov"
+  },
+  {
+    "scientific_name": "Cuculus canorus",
+    "english_name": "Common Cuckoo",
+    "tr_obs_count": 89,
+    "inat_taxon_id": 1907,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380547488/medium.jpg",
+    "photo_attribution": "(c) Oleg, some rights reserved (CC BY-NC), uploaded by Oleg"
+  },
+  {
+    "scientific_name": "Strix aluco",
+    "english_name": "Tawny Owl",
+    "tr_obs_count": 89,
+    "inat_taxon_id": 19898,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451350360/medium.jpg",
+    "photo_attribution": "(c) caroline legg, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Phylloscopus sibilatrix",
+    "english_name": "Wood Warbler",
+    "tr_obs_count": 89,
+    "inat_taxon_id": 117048,
+    "photo_url": "https://static.inaturalist.org/photos/176925323/medium.jpg",
+    "photo_attribution": "(c) Vladimir Ovchinnikov, all rights reserved, uploaded by Vladimir Ovchinnikov"
+  },
+  {
+    "scientific_name": "Glareola pratincola",
+    "english_name": "Collared Pratincole",
+    "tr_obs_count": 88,
+    "inat_taxon_id": 4604,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127206120/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Lullula arborea",
+    "english_name": "Woodlark",
+    "tr_obs_count": 88,
+    "inat_taxon_id": 7363,
+    "photo_url": "https://static.inaturalist.org/photos/65541931/medium.jpeg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Calandrella brachydactyla",
+    "english_name": "Greater Short-toed Lark",
+    "tr_obs_count": 88,
+    "inat_taxon_id": 578093,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144738236/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Mareca strepera",
+    "english_name": "Gadwall",
+    "tr_obs_count": 87,
+    "inat_taxon_id": 558439,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175540266/medium.jpg",
+    "photo_attribution": "(c) Craig Chaddock, some rights reserved (CC BY-NC), uploaded by Craig Chaddock"
+  },
+  {
+    "scientific_name": "Grus grus",
+    "english_name": "Common Crane",
+    "tr_obs_count": 85,
+    "inat_taxon_id": 41,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13745/medium.jpg",
+    "photo_attribution": "(c) Tarique Sani, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Oxyura leucocephala",
+    "english_name": "White-headed Duck",
+    "tr_obs_count": 84,
+    "inat_taxon_id": 7081,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109604096/medium.jpg",
+    "photo_attribution": "(c) Otgonbayar Tsend, some rights reserved (CC BY-NC), uploaded by Otgonbayar Tsend"
+  },
+  {
+    "scientific_name": "Irania gutturalis",
+    "english_name": "White-throated Robin",
+    "tr_obs_count": 84,
+    "inat_taxon_id": 13196,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77454594/medium.jpg",
+    "photo_attribution": "(c) Mehmet ÜNLÜ, some rights reserved (CC BY-NC), uploaded by Mehmet ÜNLÜ"
+  },
+  {
+    "scientific_name": "Remiz pendulinus",
+    "english_name": "Eurasian Penduline-Tit",
+    "tr_obs_count": 84,
+    "inat_taxon_id": 13676,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606114054/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Ficedula hypoleuca",
+    "english_name": "European Pied Flycatcher",
+    "tr_obs_count": 84,
+    "inat_taxon_id": 204512,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556162067/medium.jpg",
+    "photo_attribution": "(c) ViiruPesonen, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Riparia riparia",
+    "english_name": "Bank Swallow",
+    "tr_obs_count": 82,
+    "inat_taxon_id": 11941,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165349740/medium.jpg",
+    "photo_attribution": "(c) rupperrt78, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Dendrocoptes medius",
+    "english_name": "Middle Spotted Woodpecker",
+    "tr_obs_count": 81,
+    "inat_taxon_id": 792985,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76206/medium.jpg",
+    "photo_attribution": "(c) Joan Roca, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Ficedula parva",
+    "english_name": "Red-breasted Flycatcher",
+    "tr_obs_count": 80,
+    "inat_taxon_id": 13113,
+    "photo_url": "https://static.inaturalist.org/photos/52209994/medium.jpg",
+    "photo_attribution": "(c) Amol Kokane, all rights reserved, uploaded by Amol Kokane"
+  },
+  {
+    "scientific_name": "Regulus regulus",
+    "english_name": "Goldcrest",
+    "tr_obs_count": 79,
+    "inat_taxon_id": 793469,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339460974/medium.jpg",
+    "photo_attribution": "(c) Dave Curtis, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Cercotrichas galactotes",
+    "english_name": "Rufous-tailed Scrub-Robin",
+    "tr_obs_count": 78,
+    "inat_taxon_id": 145026,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29402866/medium.jpg",
+    "photo_attribution": "(c) El Golli Mohamed, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Circus cyaneus",
+    "english_name": "Hen Harrier",
+    "tr_obs_count": 78,
+    "inat_taxon_id": 559064,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38130778/medium.jpg",
+    "photo_attribution": "(c) Константин Самодуров, some rights reserved (CC BY-NC), uploaded by Константин Самодуров"
+  },
+  {
+    "scientific_name": "Hydrocoloeus minutus",
+    "english_name": "Little Gull",
+    "tr_obs_count": 77,
+    "inat_taxon_id": 144512,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126657733/medium.jpg",
+    "photo_attribution": "(c) vyatka, some rights reserved (CC BY-NC), uploaded by vyatka"
+  },
+  {
+    "scientific_name": "Oriolus oriolus",
+    "english_name": "Eurasian Golden Oriole",
+    "tr_obs_count": 77,
+    "inat_taxon_id": 204556,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418521674/medium.jpg",
+    "photo_attribution": "(c) Edwin Arrigui Torres, some rights reserved (CC BY-NC), uploaded by Edwin Arrigui Torres"
+  },
+  {
+    "scientific_name": "Loxia curvirostra",
+    "english_name": "Red Crossbill",
+    "tr_obs_count": 76,
+    "inat_taxon_id": 10411,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332346026/medium.jpeg",
+    "photo_attribution": "(c) Пакалнис Дэниел, some rights reserved (CC BY-NC), uploaded by Пакалнис Дэниел"
+  },
+  {
+    "scientific_name": "Regulus ignicapilla",
+    "english_name": "Common Firecrest",
+    "tr_obs_count": 76,
+    "inat_taxon_id": 117097,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173469227/medium.jpg",
+    "photo_attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings"
+  },
+  {
+    "scientific_name": "Larus canus",
+    "english_name": "Common Gull",
+    "tr_obs_count": 74,
+    "inat_taxon_id": 4356,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11219295/medium.jpeg",
+    "photo_attribution": "Estormiz, no known copyright restrictions (public domain)"
+  },
+  {
+    "scientific_name": "Anser cygnoides",
+    "english_name": "Swan Goose",
+    "tr_obs_count": 74,
+    "inat_taxon_id": 7014,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293197452/medium.jpg",
+    "photo_attribution": "(c) fangchen, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Picus viridis",
+    "english_name": "Eurasian Green Woodpecker",
+    "tr_obs_count": 74,
+    "inat_taxon_id": 144243,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242668015/medium.jpg",
+    "photo_attribution": "(c) Andrea Poggi, some rights reserved (CC BY), uploaded by Andrea Poggi"
+  },
+  {
+    "scientific_name": "Pyrrhocorax pyrrhocorax",
+    "english_name": "Red-billed Chough",
+    "tr_obs_count": 72,
+    "inat_taxon_id": 8349,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167222978/medium.jpeg",
+    "photo_attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC), uploaded by Pavel Shukov"
+  },
+  {
+    "scientific_name": "Serinus pusillus",
+    "english_name": "Fire-fronted Serin",
+    "tr_obs_count": 72,
+    "inat_taxon_id": 9238,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113016031/medium.jpg",
+    "photo_attribution": "(c) egorbirder, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Anthus trivialis",
+    "english_name": "Tree Pipit",
+    "tr_obs_count": 72,
+    "inat_taxon_id": 13711,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329702724/medium.jpg",
+    "photo_attribution": "(c) Alejandro Ocampo, some rights reserved (CC BY-NC), uploaded by Alejandro Ocampo"
+  },
+  {
+    "scientific_name": "Tachyspiza brevipes",
+    "english_name": "Levant Sparrowhawk",
+    "tr_obs_count": 72,
+    "inat_taxon_id": 1581937,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306390420/medium.jpeg",
+    "photo_attribution": "(c) dimitriskokkinidis, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Caprimulgus europaeus",
+    "english_name": "Eurasian Nightjar",
+    "tr_obs_count": 71,
+    "inat_taxon_id": 19410,
+    "photo_url": "https://static.inaturalist.org/photos/730948695/medium.jpg",
+    "photo_attribution": "(c) Can Karayel, all rights reserved, uploaded by Can Karayel"
+  },
+  {
+    "scientific_name": "Poecile lugubris",
+    "english_name": "Sombre Tit",
+    "tr_obs_count": 71,
+    "inat_taxon_id": 144808,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91937338/medium.jpeg",
+    "photo_attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning"
+  },
+  {
+    "scientific_name": "Monticola saxatilis",
+    "english_name": "Rufous-tailed Rock-Thrush",
+    "tr_obs_count": 70,
+    "inat_taxon_id": 13140,
+    "photo_url": "https://static.inaturalist.org/photos/261980857/medium.jpeg",
+    "photo_attribution": "(c) Вадим Ивушкин, all rights reserved, uploaded by Вадим Ивушкин"
+  },
+  {
+    "scientific_name": "Haliaeetus albicilla",
+    "english_name": "White-tailed Eagle",
+    "tr_obs_count": 67,
+    "inat_taxon_id": 5309,
+    "photo_url": "https://static.inaturalist.org/photos/255497450/medium.jpg",
+    "photo_attribution": "(c) Chris Burney, all rights reserved, uploaded by Chris Burney"
+  },
+  {
+    "scientific_name": "Fringilla montifringilla",
+    "english_name": "Brambling",
+    "tr_obs_count": 67,
+    "inat_taxon_id": 10069,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43710488/medium.jpg",
+    "photo_attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC), uploaded by Геннадий Колотин"
+  },
+  {
+    "scientific_name": "Montifringilla nivalis",
+    "english_name": "White-winged Snowfinch",
+    "tr_obs_count": 65,
+    "inat_taxon_id": 204544,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27975599/medium.jpg",
+    "photo_attribution": "(c) Jessica Peruzzo, some rights reserved (CC BY-NC-ND), uploaded by Jessica Peruzzo"
+  },
+  {
+    "scientific_name": "Ceryle rudis",
+    "english_name": "Pied Kingfisher",
+    "tr_obs_count": 64,
+    "inat_taxon_id": 2662,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442581673/medium.jpeg",
+    "photo_attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC), uploaded by Heinrich Human"
+  },
+  {
+    "scientific_name": "Tringa stagnatilis",
+    "english_name": "Marsh Sandpiper",
+    "tr_obs_count": 64,
+    "inat_taxon_id": 3881,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337986353/medium.jpg",
+    "photo_attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings"
+  },
+  {
+    "scientific_name": "Mareca penelope",
+    "english_name": "Eurasian Wigeon",
+    "tr_obs_count": 63,
+    "inat_taxon_id": 558441,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073225/medium.jpg",
+    "photo_attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab"
+  },
+  {
+    "scientific_name": "Saxicola maurus",
+    "english_name": "Siberian Stonechat",
+    "tr_obs_count": 62,
+    "inat_taxon_id": 201193,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57800736/medium.jpg",
+    "photo_attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY), uploaded by Константин Селивёрстов"
+  },
+  {
+    "scientific_name": "Limosa limosa",
+    "english_name": "Black-tailed Godwit",
+    "tr_obs_count": 61,
+    "inat_taxon_id": 3947,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387543070/medium.jpg",
+    "photo_attribution": "(c) thegreatdodo, some rights reserved (CC BY-NC), uploaded by thegreatdodo"
+  },
+  {
+    "scientific_name": "Turdus pilaris",
+    "english_name": "Fieldfare",
+    "tr_obs_count": 61,
+    "inat_taxon_id": 12707,
+    "photo_url": "https://static.inaturalist.org/photos/6651903/medium.jpg",
+    "photo_attribution": "(c) František Bednár, all rights reserved, uploaded by František Bednár"
+  },
+  {
+    "scientific_name": "Gavia arctica",
+    "english_name": "Arctic Loon",
+    "tr_obs_count": 59,
+    "inat_taxon_id": 4623,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437543805/medium.jpg",
+    "photo_attribution": "(c) Aleksandr Tolchkov, some rights reserved (CC BY-NC), uploaded by Aleksandr Tolchkov"
+  },
+  {
+    "scientific_name": "Jynx torquilla",
+    "english_name": "Eurasian Wryneck",
+    "tr_obs_count": 59,
+    "inat_taxon_id": 18448,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105374707/medium.jpg",
+    "photo_attribution": "(c) Happy The Monk Singh, some rights reserved (CC BY-NC), uploaded by Happy The Monk Singh"
+  },
+  {
+    "scientific_name": "Sternula albifrons",
+    "english_name": "Little Tern",
+    "tr_obs_count": 59,
+    "inat_taxon_id": 144529,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359001673/medium.jpg",
+    "photo_attribution": "(c) PotMart186, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Curruca crassirostris",
+    "english_name": "Eastern Orphean Warbler",
+    "tr_obs_count": 59,
+    "inat_taxon_id": 1289479,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1852359/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Curruca nisoria",
+    "english_name": "Barred Warbler",
+    "tr_obs_count": 59,
+    "inat_taxon_id": 1289488,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211458488/medium.jpeg",
+    "photo_attribution": "(c) sooloovey, some rights reserved (CC BY-NC), uploaded by sooloovey"
+  },
+  {
+    "scientific_name": "Carpodacus erythrinus",
+    "english_name": "Common Rosefinch",
+    "tr_obs_count": 58,
+    "inat_taxon_id": 9639,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28920664/medium.jpg",
+    "photo_attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC), uploaded by Геннадий Колотин"
+  },
+  {
+    "scientific_name": "Luscinia svecica",
+    "english_name": "Bluethroat",
+    "tr_obs_count": 58,
+    "inat_taxon_id": 13071,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104155463/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Falco eleonorae",
+    "english_name": "Eleonora's Falcon",
+    "tr_obs_count": 56,
+    "inat_taxon_id": 4671,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460018123/medium.jpg",
+    "photo_attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC), uploaded by Valia Pavlou"
+  },
+  {
+    "scientific_name": "Sylvia borin",
+    "english_name": "Garden Warbler",
+    "tr_obs_count": 56,
+    "inat_taxon_id": 15302,
+    "photo_url": "https://static.inaturalist.org/photos/60187618/medium.jpeg",
+    "photo_attribution": "(c) Татьяна Спицына, all rights reserved, uploaded by Татьяна Спицына"
+  },
+  {
+    "scientific_name": "Pastor roseus",
+    "english_name": "Rosy Starling",
+    "tr_obs_count": 56,
+    "inat_taxon_id": 145108,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299373712/medium.jpg",
+    "photo_attribution": "(c) Бобаченко Елена, some rights reserved (CC BY-NC), uploaded by Бобаченко Елена"
+  },
+  {
+    "scientific_name": "Merops persicus",
+    "english_name": "Blue-cheeked Bee-eater",
+    "tr_obs_count": 55,
+    "inat_taxon_id": 2245,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131752926/medium.jpg",
+    "photo_attribution": "(c) egorbirder, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Rallus aquaticus",
+    "english_name": "Water Rail",
+    "tr_obs_count": 55,
+    "inat_taxon_id": 513926,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118677610/medium.jpg",
+    "photo_attribution": "(c) egorbirder, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Gallus gallus",
+    "english_name": "Red Junglefowl",
+    "tr_obs_count": 54,
+    "inat_taxon_id": 882,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3784873/medium.jpg",
+    "photo_attribution": "(c) Julien Renoult, some rights reserved (CC BY), uploaded by Julien Renoult"
+  },
+  {
+    "scientific_name": "Geronticus eremita",
+    "english_name": "Northern Bald Ibis",
+    "tr_obs_count": 54,
+    "inat_taxon_id": 3753,
+    "photo_url": "https://static.inaturalist.org/photos/166269455/medium.jpg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Hydroprogne caspia",
+    "english_name": "Caspian Tern",
+    "tr_obs_count": 54,
+    "inat_taxon_id": 144537,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486575200/medium.jpg",
+    "photo_attribution": "(c) Jef-B, some rights reserved (CC BY-NC), uploaded by Jef-B"
+  },
+  {
+    "scientific_name": "Alaudala heinei",
+    "english_name": "Turkestan Short-toed Lark",
+    "tr_obs_count": 54,
+    "inat_taxon_id": 1287022,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128546465/medium.jpg",
+    "photo_attribution": "(c) egorbirder, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Tringa erythropus",
+    "english_name": "Spotted Redshank",
+    "tr_obs_count": 53,
+    "inat_taxon_id": 3882,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347059364/medium.jpg",
+    "photo_attribution": "(c) Ján Svetlík, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Larus fuscus",
+    "english_name": "Lesser Black-backed Gull",
+    "tr_obs_count": 53,
+    "inat_taxon_id": 4381,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681433628/medium.jpg",
+    "photo_attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins"
+  },
+  {
+    "scientific_name": "Gyps fulvus",
+    "english_name": "Eurasian Griffon",
+    "tr_obs_count": 53,
+    "inat_taxon_id": 5366,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202775885/medium.jpeg",
+    "photo_attribution": "(c) Gökçe Coşkun, some rights reserved (CC BY-NC), uploaded by Gökçe Coşkun"
+  },
+  {
+    "scientific_name": "Halcyon smyrnensis",
+    "english_name": "White-throated Kingfisher",
+    "tr_obs_count": 53,
+    "inat_taxon_id": 204519,
+    "photo_url": "https://static.inaturalist.org/photos/294107276/medium.jpeg",
+    "photo_attribution": "(c) Mohammad Tarik Hasan, all rights reserved, uploaded by Mohammad Tarik Hasan"
+  },
+  {
+    "scientific_name": "Anthus cervinus",
+    "english_name": "Red-throated Pipit",
+    "tr_obs_count": 52,
+    "inat_taxon_id": 13721,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96825051/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Falco vespertinus",
+    "english_name": "Red-footed Falcon",
+    "tr_obs_count": 50,
+    "inat_taxon_id": 4641,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122154683/medium.jpeg",
+    "photo_attribution": "(c) Mourad Harzallah, some rights reserved (CC BY), uploaded by Mourad Harzallah"
+  },
+  {
+    "scientific_name": "Haematopus ostralegus",
+    "english_name": "Eurasian Oystercatcher",
+    "tr_obs_count": 50,
+    "inat_taxon_id": 4843,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1940433/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Gypaetus barbatus",
+    "english_name": "Bearded Vulture",
+    "tr_obs_count": 50,
+    "inat_taxon_id": 5379,
+    "photo_url": "https://static.inaturalist.org/photos/65759335/medium.jpg",
+    "photo_attribution": "(c) Julio Eiroa - natureandphoto, all rights reserved, uploaded by Julio Eiroa - natureandphoto"
+  },
+  {
+    "scientific_name": "Motacilla citreola",
+    "english_name": "Citrine Wagtail",
+    "tr_obs_count": 50,
+    "inat_taxon_id": 13687,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120616866/medium.jpg",
+    "photo_attribution": "(c) egorbirder, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Astur gentilis",
+    "english_name": "Eurasian Goshawk",
+    "tr_obs_count": 49,
+    "inat_taxon_id": 1579015,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61773674/medium.jpg",
+    "photo_attribution": "(c) Luigi Andena, some rights reserved (CC BY-NC), uploaded by Luigi Andena"
+  },
+  {
+    "scientific_name": "Phasianus colchicus",
+    "english_name": "Ring-necked Pheasant",
+    "tr_obs_count": 48,
+    "inat_taxon_id": 981,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176733796/medium.jpg",
+    "photo_attribution": "(c) Frank Lin, some rights reserved (CC BY-NC), uploaded by Frank Lin"
+  },
+  {
+    "scientific_name": "Pyrrhocorax graculus",
+    "english_name": "Yellow-billed Chough",
+    "tr_obs_count": 46,
+    "inat_taxon_id": 8350,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27354873/medium.jpg",
+    "photo_attribution": "(c) Marco Vicariotto, some rights reserved (CC BY-NC-ND), uploaded by Marco Vicariotto"
+  },
+  {
+    "scientific_name": "Turdus iliacus",
+    "english_name": "Redwing",
+    "tr_obs_count": 46,
+    "inat_taxon_id": 12749,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28746692/medium.jpg",
+    "photo_attribution": "(c) Aleksey Levashkin, some rights reserved (CC BY-NC), uploaded by Aleksey Levashkin"
+  },
+  {
+    "scientific_name": "Cinclus cinclus",
+    "english_name": "White-throated Dipper",
+    "tr_obs_count": 45,
+    "inat_taxon_id": 7647,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82887570/medium.jpg",
+    "photo_attribution": "(c) \nDirk-Jan van Roest, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Pandion haliaetus",
+    "english_name": "Osprey",
+    "tr_obs_count": 45,
+    "inat_taxon_id": 116999,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6903515/medium.jpg",
+    "photo_attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley"
+  },
+  {
+    "scientific_name": "Oenanthe xanthoprymna",
+    "english_name": "Kurdish Wheatear",
+    "tr_obs_count": 45,
+    "inat_taxon_id": 979835,
+    "photo_url": "https://static.inaturalist.org/photos/409767433/medium.jpeg",
+    "photo_attribution": "(c) Çağan Abbasoğlu, all rights reserved, uploaded by Çağan Abbasoğlu"
+  },
+  {
+    "scientific_name": "Rhodopechys sanguineus",
+    "english_name": "Crimson-winged Finch",
+    "tr_obs_count": 44,
+    "inat_taxon_id": 73344,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33689094/medium.jpg",
+    "photo_attribution": "(c) Mehmet ÜNLÜ, some rights reserved (CC BY-NC), uploaded by Mehmet ÜNLÜ"
+  },
+  {
+    "scientific_name": "Acrocephalus palustris",
+    "english_name": "Marsh Warbler",
+    "tr_obs_count": 44,
+    "inat_taxon_id": 116802,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42253420/medium.jpeg",
+    "photo_attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC), uploaded by Jakob Fahr"
+  },
+  {
+    "scientific_name": "Francolinus francolinus",
+    "english_name": "Black Francolin",
+    "tr_obs_count": 43,
+    "inat_taxon_id": 649,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9743874/medium.jpeg",
+    "photo_attribution": "(c) markus lilje, some rights reserved (CC BY-NC-ND), uploaded by markus lilje"
+  },
+  {
+    "scientific_name": "Arenaria interpres",
+    "english_name": "Ruddy Turnstone",
+    "tr_obs_count": 43,
+    "inat_taxon_id": 3938,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771146321/medium.jpg",
+    "photo_attribution": "(c) John Turner Cambridge, some rights reserved (CC BY-NC), uploaded by John Turner Cambridge"
+  },
+  {
+    "scientific_name": "Tyto alba",
+    "english_name": "Western Barn Owl",
+    "tr_obs_count": 42,
+    "inat_taxon_id": 20445,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165796940/medium.jpg",
+    "photo_attribution": "(c) john.purvis, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Ichthyaetus ichthyaetus",
+    "english_name": "Pallas's Gull",
+    "tr_obs_count": 42,
+    "inat_taxon_id": 144521,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102429592/medium.jpg",
+    "photo_attribution": "(c) Dhaivat A, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Numenius phaeopus",
+    "english_name": "Eurasian Whimbrel",
+    "tr_obs_count": 41,
+    "inat_taxon_id": 3901,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588065881/medium.jpg",
+    "photo_attribution": "(c) Pierre Dalous, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Prunella modularis",
+    "english_name": "Dunnock",
+    "tr_obs_count": 41,
+    "inat_taxon_id": 13988,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409496277/medium.jpg",
+    "photo_attribution": "(c) Ben Ackerley, some rights reserved (CC BY-NC), uploaded by Ben Ackerley"
+  },
+  {
+    "scientific_name": "Curruca cantillans",
+    "english_name": "Eastern Subalpine Warbler",
+    "tr_obs_count": 41,
+    "inat_taxon_id": 1289200,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1852354/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Calidris ferruginea",
+    "english_name": "Curlew Sandpiper",
+    "tr_obs_count": 40,
+    "inat_taxon_id": 3863,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2324759/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Pluvialis apricaria",
+    "english_name": "European Golden-Plover",
+    "tr_obs_count": 40,
+    "inat_taxon_id": 4889,
+    "photo_url": "https://static.inaturalist.org/photos/104913976/medium.jpeg",
+    "photo_attribution": "(c) Максим Афанасьев, all rights reserved, uploaded by Максим Афанасьев"
+  },
+  {
+    "scientific_name": "Pyrrhula pyrrhula",
+    "english_name": "Eurasian Bullfinch",
+    "tr_obs_count": 40,
+    "inat_taxon_id": 9462,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342258029/medium.jpeg",
+    "photo_attribution": "(c) yury-redkin, some rights reserved (CC BY-NC), uploaded by yury-redkin"
+  },
+  {
+    "scientific_name": "Luscinia luscinia",
+    "english_name": "Thrush Nightingale",
+    "tr_obs_count": 40,
+    "inat_taxon_id": 13075,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199649010/medium.jpeg",
+    "photo_attribution": "(c) Татьяна Губина, some rights reserved (CC BY-NC), uploaded by Татьяна Губина"
+  },
+  {
+    "scientific_name": "Acrocephalus melanopogon",
+    "english_name": "Moustached Warbler",
+    "tr_obs_count": 40,
+    "inat_taxon_id": 116799,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96456323/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Burhinus oedicnemus",
+    "english_name": "Eurasian Stone-curlew",
+    "tr_obs_count": 39,
+    "inat_taxon_id": 4923,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344484644/medium.jpg",
+    "photo_attribution": "(c) Carlo, some rights reserved (CC BY-NC), uploaded by Carlo"
+  },
+  {
+    "scientific_name": "Prunella ocularis",
+    "english_name": "Radde's Accentor",
+    "tr_obs_count": 39,
+    "inat_taxon_id": 13993,
+    "photo_url": "https://static.inaturalist.org/photos/451556939/medium.jpg",
+    "photo_attribution": "(c) Karlsefni, all rights reserved, uploaded by Karlsefni"
+  },
+  {
+    "scientific_name": "Falco columbarius",
+    "english_name": "Merlin",
+    "tr_obs_count": 38,
+    "inat_taxon_id": 4672,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625447408/medium.jpg",
+    "photo_attribution": "(c) Jef-B, some rights reserved (CC BY-NC), uploaded by Jef-B"
+  },
+  {
+    "scientific_name": "Porphyrio poliocephalus",
+    "english_name": "Gray-headed Swamphen",
+    "tr_obs_count": 38,
+    "inat_taxon_id": 474332,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344911929/medium.jpg",
+    "photo_attribution": "(c) cdewerowe, some rights reserved (CC BY-NC), uploaded by cdewerowe"
+  },
+  {
+    "scientific_name": "Tetraogallus caspius",
+    "english_name": "Caspian Snowcock",
+    "tr_obs_count": 37,
+    "inat_taxon_id": 592,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431001937/medium.png",
+    "photo_attribution": "(c) smeckert, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Calidris temminckii",
+    "english_name": "Temminck's Stint",
+    "tr_obs_count": 36,
+    "inat_taxon_id": 3837,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199039788/medium.jpg",
+    "photo_attribution": "(c) Filipp Suvorov, some rights reserved (CC BY-NC), uploaded by Filipp Suvorov"
+  },
+  {
+    "scientific_name": "Circus macrourus",
+    "english_name": "Pallid Harrier",
+    "tr_obs_count": 36,
+    "inat_taxon_id": 5178,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210924816/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Picus canus",
+    "english_name": "Grey-headed Woodpecker",
+    "tr_obs_count": 36,
+    "inat_taxon_id": 18301,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355914852/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Phylloscopus orientalis",
+    "english_name": "Eastern Bonelli's Warbler",
+    "tr_obs_count": 36,
+    "inat_taxon_id": 144923,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/138544214/medium.jpeg",
+    "photo_attribution": "(c) Johanna Beam, some rights reserved (CC BY-NC), uploaded by Johanna Beam"
+  },
+  {
+    "scientific_name": "Sitta tephronota",
+    "english_name": "Eastern Rock Nuthatch",
+    "tr_obs_count": 35,
+    "inat_taxon_id": 14836,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338832424/medium.jpeg",
+    "photo_attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC), uploaded by Pavel Shukov"
+  },
+  {
+    "scientific_name": "Zapornia parva",
+    "english_name": "Little Crake",
+    "tr_obs_count": 35,
+    "inat_taxon_id": 508919,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323059744/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Pterocles orientalis",
+    "english_name": "Black-bellied Sandgrouse",
+    "tr_obs_count": 33,
+    "inat_taxon_id": 117088,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135811/medium.jpg",
+    "photo_attribution": "(c) Ján Svetlík, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Elanus caeruleus",
+    "english_name": "Black-winged Kite",
+    "tr_obs_count": 31,
+    "inat_taxon_id": 5275,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183749378/medium.jpeg",
+    "photo_attribution": "(c) Daniel Liepack, some rights reserved (CC BY-NC), uploaded by Daniel Liepack"
+  },
+  {
+    "scientific_name": "Prunella collaris",
+    "english_name": "Alpine Accentor",
+    "tr_obs_count": 31,
+    "inat_taxon_id": 13996,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1806727/medium.jpg",
+    "photo_attribution": "(c) Paco Gómez, some rights reserved (CC BY-SA)"
+  },
+  {
+    "scientific_name": "Calidris alba",
+    "english_name": "Sanderling",
+    "tr_obs_count": 29,
+    "inat_taxon_id": 3849,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232281217/medium.jpeg",
+    "photo_attribution": "(c) Marco Chan, some rights reserved (CC BY), uploaded by Marco Chan"
+  },
+  {
+    "scientific_name": "Botaurus stellaris",
+    "english_name": "Eurasian Bittern",
+    "tr_obs_count": 29,
+    "inat_taxon_id": 5033,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60579218/medium.jpg",
+    "photo_attribution": "(c) Tatyana Zarubo, some rights reserved (CC BY-NC), uploaded by Tatyana Zarubo"
+  },
+  {
+    "scientific_name": "Emberiza cineracea",
+    "english_name": "Cinereous Bunting",
+    "tr_obs_count": 29,
+    "inat_taxon_id": 9217,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2399027/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Ichthyaetus audouinii",
+    "english_name": "Audouin's Gull",
+    "tr_obs_count": 29,
+    "inat_taxon_id": 144522,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107270089/medium.jpg",
+    "photo_attribution": "(c) Xavier Rufray, some rights reserved (CC BY-NC), uploaded by Xavier Rufray"
+  },
+  {
+    "scientific_name": "Argya altirostris",
+    "english_name": "Iraq Babbler",
+    "tr_obs_count": 29,
+    "inat_taxon_id": 1289419,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7565712/medium.jpg",
+    "photo_attribution": "(c) Wildlife Fred25, bazı hakları saklıdır (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Larus marinus",
+    "english_name": "Great Black-backed Gull",
+    "tr_obs_count": 28,
+    "inat_taxon_id": 4368,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179379095/medium.jpeg",
+    "photo_attribution": "(c) Alex Shure, some rights reserved (CC BY-NC), uploaded by Alex Shure"
+  },
+  {
+    "scientific_name": "Chlidonias niger",
+    "english_name": "Black Tern",
+    "tr_obs_count": 28,
+    "inat_taxon_id": 4512,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3789202/medium.jpeg",
+    "photo_attribution": "(c) David Yeany, some rights reserved (CC BY-NC), uploaded by David Yeany"
+  },
+  {
+    "scientific_name": "Otus brucei",
+    "english_name": "Pallid Scops-Owl",
+    "tr_obs_count": 28,
+    "inat_taxon_id": 20285,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297800079/medium.jpg",
+    "photo_attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC), uploaded by Avinash Bhagat"
+  },
+  {
+    "scientific_name": "Ammoperdix griseogularis",
+    "english_name": "See-see Partridge",
+    "tr_obs_count": 27,
+    "inat_taxon_id": 1049,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579023161/medium.jpg",
+    "photo_attribution": "(c) Ahmet Karataş, some rights reserved (CC BY-NC), uploaded by Ahmet Karataş"
+  },
+  {
+    "scientific_name": "Numida meleagris",
+    "english_name": "Helmeted Guineafowl",
+    "tr_obs_count": 27,
+    "inat_taxon_id": 1428,
+    "photo_url": "https://static.inaturalist.org/photos/739778267/medium.jpg",
+    "photo_attribution": "(c) Ian N. White, all rights reserved, uploaded by Ian N. White"
+  },
+  {
+    "scientific_name": "Curruca mystacea",
+    "english_name": "Ménétries's Warbler",
+    "tr_obs_count": 26,
+    "inat_taxon_id": 1289475,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508806067/medium.jpg",
+    "photo_attribution": "(c) Axel Gosseries, some rights reserved (CC BY-NC), uploaded by Axel Gosseries"
+  },
+  {
+    "scientific_name": "Clamator glandarius",
+    "english_name": "Great Spotted Cuckoo",
+    "tr_obs_count": 24,
+    "inat_taxon_id": 1787,
+    "photo_url": "https://static.inaturalist.org/photos/65549989/medium.jpg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Scolopax rusticola",
+    "english_name": "Eurasian Woodcock",
+    "tr_obs_count": 24,
+    "inat_taxon_id": 3931,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64987854/medium.jpg",
+    "photo_attribution": "(c) Roberto Ghiglia, some rights reserved (CC BY-NC), uploaded by Roberto Ghiglia"
+  },
+  {
+    "scientific_name": "Circus pygargus",
+    "english_name": "Montagu's Harrier",
+    "tr_obs_count": 24,
+    "inat_taxon_id": 5167,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83451925/medium.jpg",
+    "photo_attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY), uploaded by Вячеслав Юсупов"
+  },
+  {
+    "scientific_name": "Poecile palustris",
+    "english_name": "Marsh Tit",
+    "tr_obs_count": 24,
+    "inat_taxon_id": 144809,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436733670/medium.jpg",
+    "photo_attribution": "(c) fra298, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Anarhynchus leschenaultii",
+    "english_name": "Greater Sand-Plover",
+    "tr_obs_count": 24,
+    "inat_taxon_id": 1505629,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122028030/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Anser albifrons",
+    "english_name": "Greater White-fronted Goose",
+    "tr_obs_count": 23,
+    "inat_taxon_id": 7019,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393841552/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Coturnix coturnix",
+    "english_name": "Common Quail",
+    "tr_obs_count": 22,
+    "inat_taxon_id": 804,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5788480/medium.jpg",
+    "photo_attribution": "(c) Ján Svetlík, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Cygnus columbianus",
+    "english_name": "Tundra Swan",
+    "tr_obs_count": 22,
+    "inat_taxon_id": 6917,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183205026/medium.jpeg",
+    "photo_attribution": "no rights reserved, uploaded by Andy Wilson"
+  },
+  {
+    "scientific_name": "Calonectris diomedea",
+    "english_name": "Scopoli's Shearwater",
+    "tr_obs_count": 22,
+    "inat_taxon_id": 509656,
+    "photo_url": "https://static.inaturalist.org/photos/238529558/medium.jpeg",
+    "photo_attribution": "(c) Fabio Cianchi, all rights reserved, uploaded by Fabio Cianchi"
+  },
+  {
+    "scientific_name": "Mergellus albellus",
+    "english_name": "Smew",
+    "tr_obs_count": 21,
+    "inat_taxon_id": 7192,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2779438/medium.jpg",
+    "photo_attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley"
+  },
+  {
+    "scientific_name": "Cisticola juncidis",
+    "english_name": "Zitting Cisticola",
+    "tr_obs_count": 21,
+    "inat_taxon_id": 7697,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180576291/medium.jpg",
+    "photo_attribution": "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Rhodospiza obsoleta",
+    "english_name": "Desert Finch",
+    "tr_obs_count": 21,
+    "inat_taxon_id": 145293,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268195788/medium.jpg",
+    "photo_attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA), uploaded by Kudaibergen Amirekul"
+  },
+  {
+    "scientific_name": "Limosa lapponica",
+    "english_name": "Bar-tailed Godwit",
+    "tr_obs_count": 20,
+    "inat_taxon_id": 3951,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463499194/medium.jpg",
+    "photo_attribution": "(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden"
+  },
+  {
+    "scientific_name": "Aquila nipalensis",
+    "english_name": "Steppe Eagle",
+    "tr_obs_count": 20,
+    "inat_taxon_id": 5083,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91218862/medium.jpeg",
+    "photo_attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning"
+  },
+  {
+    "scientific_name": "Cygnus cygnus",
+    "english_name": "Whooper Swan",
+    "tr_obs_count": 20,
+    "inat_taxon_id": 6916,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61003700/medium.jpeg",
+    "photo_attribution": "(c) Bird Explorers, some rights reserved (CC BY-NC), uploaded by Bird Explorers"
+  },
+  {
+    "scientific_name": "Mergus serrator",
+    "english_name": "Red-breasted Merganser",
+    "tr_obs_count": 20,
+    "inat_taxon_id": 6996,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30683519/medium.jpg",
+    "photo_attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal"
+  },
+  {
+    "scientific_name": "Bubo bubo",
+    "english_name": "Eurasian Eagle-Owl",
+    "tr_obs_count": 20,
+    "inat_taxon_id": 20059,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1513765/medium.jpg",
+    "photo_attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY), uploaded by Kim, Hyun-tae"
+  },
+  {
+    "scientific_name": "Ketupa zeylonensis",
+    "english_name": "Brown Fish-Owl",
+    "tr_obs_count": 20,
+    "inat_taxon_id": 20343,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638539387/medium.jpg",
+    "photo_attribution": "(c) Шальнов Кирилл, some rights reserved (CC BY), uploaded by Шальнов Кирилл"
+  },
+  {
+    "scientific_name": "Hippolais olivetorum",
+    "english_name": "Olive-tree Warbler",
+    "tr_obs_count": 20,
+    "inat_taxon_id": 116920,
+    "photo_url": "https://static.inaturalist.org/photos/65505062/medium.jpeg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Lanius excubitor",
+    "english_name": "Great Gray Shrike",
+    "tr_obs_count": 20,
+    "inat_taxon_id": 559070,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184026991/medium.jpeg",
+    "photo_attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning"
+  },
+  {
+    "scientific_name": "Grus virgo",
+    "english_name": "Demoiselle Crane",
+    "tr_obs_count": 19,
+    "inat_taxon_id": 48,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170977267/medium.jpg",
+    "photo_attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC), uploaded by Avinash Bhagat"
+  },
+  {
+    "scientific_name": "Ficedula semitorquata",
+    "english_name": "Semicollared Flycatcher",
+    "tr_obs_count": 19,
+    "inat_taxon_id": 13126,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321821696/medium.jpeg",
+    "photo_attribution": "(c) dimitriskokkinidis, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Passer moabiticus",
+    "english_name": "Dead Sea Sparrow",
+    "tr_obs_count": 19,
+    "inat_taxon_id": 13868,
+    "photo_url": "https://static.inaturalist.org/photos/65628217/medium.jpeg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Hippolais languida",
+    "english_name": "Upcher's Warbler",
+    "tr_obs_count": 19,
+    "inat_taxon_id": 116919,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1431028/medium.jpg",
+    "photo_attribution": "(c) Peter Steward, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Bombycilla garrulus",
+    "english_name": "Bohemian Waxwing",
+    "tr_obs_count": 18,
+    "inat_taxon_id": 7429,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59611753/medium.jpeg",
+    "photo_attribution": "(c) Илья Сухов, some rights reserved (CC BY-NC), uploaded by Илья Сухов"
+  },
+  {
+    "scientific_name": "Turdus torquatus",
+    "english_name": "Ring Ouzel",
+    "tr_obs_count": 18,
+    "inat_taxon_id": 12740,
+    "photo_url": "https://static.inaturalist.org/photos/66245536/medium.jpeg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Phylloscopus sindianus",
+    "english_name": "Mountain Chiffchaff",
+    "tr_obs_count": 18,
+    "inat_taxon_id": 117049,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153071117/medium.jpg",
+    "photo_attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC), uploaded by Luca Boscain"
+  },
+  {
+    "scientific_name": "Perdix perdix",
+    "english_name": "Gray Partridge",
+    "tr_obs_count": 17,
+    "inat_taxon_id": 831,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344182442/medium.jpg",
+    "photo_attribution": "(c) patrickgoa, some rights reserved (CC BY-NC), uploaded by patrickgoa"
+  },
+  {
+    "scientific_name": "Porzana porzana",
+    "english_name": "Spotted Crake",
+    "tr_obs_count": 16,
+    "inat_taxon_id": 178,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41827491/medium.jpg",
+    "photo_attribution": "(c) Dmitry Dubikovskiy, some rights reserved (CC BY-NC), uploaded by Dmitry Dubikovskiy"
+  },
+  {
+    "scientific_name": "Podiceps grisegena",
+    "english_name": "Red-necked Grebe",
+    "tr_obs_count": 16,
+    "inat_taxon_id": 4224,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/653469754/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Emberiza buchanani",
+    "english_name": "Grey-necked Bunting",
+    "tr_obs_count": 16,
+    "inat_taxon_id": 9205,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101886708/medium.jpg",
+    "photo_attribution": "(c) Daniel König, some rights reserved (CC BY-NC), uploaded by Daniel König"
+  },
+  {
+    "scientific_name": "Tichodroma muraria",
+    "english_name": "Wallcreeper",
+    "tr_obs_count": 16,
+    "inat_taxon_id": 14840,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600349296/medium.jpg",
+    "photo_attribution": "(c) Carlo, some rights reserved (CC BY-NC), uploaded by Carlo"
+  },
+  {
+    "scientific_name": "Carpospiza brachydactyla",
+    "english_name": "Pale Rockfinch",
+    "tr_obs_count": 16,
+    "inat_taxon_id": 145330,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148245572/medium.jpg",
+    "photo_attribution": "(c) Shahrzad Fattahi, some rights reserved (CC BY-NC), uploaded by Shahrzad Fattahi"
+  },
+  {
+    "scientific_name": "Columba oenas",
+    "english_name": "Stock Dove",
+    "tr_obs_count": 15,
+    "inat_taxon_id": 3033,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119807269/medium.jpg",
+    "photo_attribution": "(c) Paul Lewis, some rights reserved (CC BY), uploaded by Paul Lewis"
+  },
+  {
+    "scientific_name": "Pycnonotus leucotis",
+    "english_name": "White-eared Bulbul",
+    "tr_obs_count": 15,
+    "inat_taxon_id": 14590,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17448410/medium.jpg",
+    "photo_attribution": "(c) Saurabh Agrawal, some rights reserved (CC BY-NC), uploaded by Saurabh Agrawal"
+  },
+  {
+    "scientific_name": "Dryocopus martius",
+    "english_name": "Black Woodpecker",
+    "tr_obs_count": 15,
+    "inat_taxon_id": 17835,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31574109/medium.jpg",
+    "photo_attribution": "(c) Александр, some rights reserved (CC BY-NC-SA), uploaded by Александр"
+  },
+  {
+    "scientific_name": "Dendrocopos leucotos",
+    "english_name": "White-backed Woodpecker",
+    "tr_obs_count": 15,
+    "inat_taxon_id": 17943,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464448606/medium.jpg",
+    "photo_attribution": "(c) Leonid, some rights reserved (CC BY-NC), uploaded by Leonid"
+  },
+  {
+    "scientific_name": "Asio flammeus",
+    "english_name": "Short-eared Owl",
+    "tr_obs_count": 15,
+    "inat_taxon_id": 20315,
+    "photo_url": "https://static.inaturalist.org/photos/30378889/medium.jpg",
+    "photo_attribution": "(c) S.G.R., all rights reserved, uploaded by S.G.R."
+  },
+  {
+    "scientific_name": "Hippolais icterina",
+    "english_name": "Icterine Warbler",
+    "tr_obs_count": 15,
+    "inat_taxon_id": 116918,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100390771/medium.jpg",
+    "photo_attribution": "(c) Radovan Václav, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Gymnoris xanthocollis",
+    "english_name": "Yellow-throated Sparrow",
+    "tr_obs_count": 15,
+    "inat_taxon_id": 979724,
+    "photo_url": "https://static.inaturalist.org/photos/690696555/medium.jpg",
+    "photo_attribution": "(c) sujan shrestha, all rights reserved, uploaded by sujan shrestha"
+  },
+  {
+    "scientific_name": "Apus affinis",
+    "english_name": "Little Swift",
+    "tr_obs_count": 14,
+    "inat_taxon_id": 6612,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173576219/medium.jpg",
+    "photo_attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins"
+  },
+  {
+    "scientific_name": "Melanocorypha bimaculata",
+    "english_name": "Bimaculated Lark",
+    "tr_obs_count": 14,
+    "inat_taxon_id": 7366,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117209398/medium.jpeg",
+    "photo_attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová"
+  },
+  {
+    "scientific_name": "Oenanthe pleschanka",
+    "english_name": "Pied Wheatear",
+    "tr_obs_count": 14,
+    "inat_taxon_id": 12830,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299720791/medium.jpg",
+    "photo_attribution": "(c) Бобаченко Елена, some rights reserved (CC BY-NC), uploaded by Бобаченко Елена"
+  },
+  {
+    "scientific_name": "Milvus milvus",
+    "english_name": "Red Kite",
+    "tr_obs_count": 13,
+    "inat_taxon_id": 5267,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385450468/medium.jpg",
+    "photo_attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY), uploaded by Dr. Sven Gippner"
+  },
+  {
+    "scientific_name": "Oenanthe cypriaca",
+    "english_name": "Cyprus Wheatear",
+    "tr_obs_count": 13,
+    "inat_taxon_id": 12834,
+    "photo_url": "https://static.inaturalist.org/photos/269803252/medium.jpeg",
+    "photo_attribution": "(c) Fanis Theofanopoulos (ASalafa Deri), all rights reserved, uploaded by Fanis Theofanopoulos (ASalafa Deri)"
+  },
+  {
+    "scientific_name": "Podiceps auritus",
+    "english_name": "Horned Grebe",
+    "tr_obs_count": 12,
+    "inat_taxon_id": 4209,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69570446/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Clangula hyemalis",
+    "english_name": "Long-tailed Duck",
+    "tr_obs_count": 12,
+    "inat_taxon_id": 7170,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179651221/medium.jpeg",
+    "photo_attribution": "(c) Rails and roadtrips, some rights reserved (CC BY-NC), uploaded by Rails and roadtrips"
+  },
+  {
+    "scientific_name": "Larus argentatus",
+    "english_name": "European Herring Gull",
+    "tr_obs_count": 12,
+    "inat_taxon_id": 204533,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198439202/medium.jpeg",
+    "photo_attribution": "(c) Andrew Thompson, some rights reserved (CC BY-NC), uploaded by Andrew Thompson"
+  },
+  {
+    "scientific_name": "Oena capensis",
+    "english_name": "Namaqua Dove",
+    "tr_obs_count": 11,
+    "inat_taxon_id": 3652,
+    "photo_url": "https://static.inaturalist.org/photos/235285540/medium.jpg",
+    "photo_attribution": "(c) Asrat Ayalew Gella, all rights reserved, uploaded by Asrat Ayalew Gella"
+  },
+  {
+    "scientific_name": "Stercorarius parasiticus",
+    "english_name": "Parasitic Jaeger",
+    "tr_obs_count": 11,
+    "inat_taxon_id": 4489,
+    "photo_url": "https://static.inaturalist.org/photos/84985699/medium.jpg",
+    "photo_attribution": "(c) Don-Jean Leandri-Breton, all rights reserved, uploaded by Don-Jean Leandri-Breton"
+  },
+  {
+    "scientific_name": "Bucephala clangula",
+    "english_name": "Common Goldeneye",
+    "tr_obs_count": 11,
+    "inat_taxon_id": 6990,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248120204/medium.jpg",
+    "photo_attribution": "(c) brian stahls, some rights reserved (CC BY-NC), uploaded by brian stahls"
+  },
+  {
+    "scientific_name": "Calidris falcinellus",
+    "english_name": "Broad-billed Sandpiper",
+    "tr_obs_count": 11,
+    "inat_taxon_id": 339594,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265474287/medium.jpg",
+    "photo_attribution": "(c) Анатолий Кузьмин, some rights reserved (CC BY-NC), uploaded by Анатолий Кузьмин"
+  },
+  {
+    "scientific_name": "Linaria flavirostris",
+    "english_name": "Twite",
+    "tr_obs_count": 11,
+    "inat_taxon_id": 558633,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109526950/medium.jpg",
+    "photo_attribution": "(c) Dmitry Dubikovskiy, some rights reserved (CC BY-NC), uploaded by Dmitry Dubikovskiy"
+  },
+  {
+    "scientific_name": "Otis tarda",
+    "english_name": "Great Bustard",
+    "tr_obs_count": 10,
+    "inat_taxon_id": 77,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102883570/medium.jpg",
+    "photo_attribution": "(c) Andrej Chudý, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Crex crex",
+    "english_name": "Corn Crake",
+    "tr_obs_count": 10,
+    "inat_taxon_id": 443,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586134822/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Calidris canutus",
+    "english_name": "Red Knot",
+    "tr_obs_count": 10,
+    "inat_taxon_id": 3845,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198196733/medium.jpeg",
+    "photo_attribution": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC), uploaded by Miguel A Mejias, PhD."
+  },
+  {
+    "scientific_name": "Gallinago media",
+    "english_name": "Great Snipe",
+    "tr_obs_count": 10,
+    "inat_taxon_id": 3919,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308401816/medium.jpeg",
+    "photo_attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning"
+  },
+  {
+    "scientific_name": "Phoeniconaias minor",
+    "english_name": "Lesser Flamingo",
+    "tr_obs_count": 10,
+    "inat_taxon_id": 4259,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89723844/medium.jpg",
+    "photo_attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC), uploaded by Uday Agashe"
+  },
+  {
+    "scientific_name": "Branta ruficollis",
+    "english_name": "Red-breasted Goose",
+    "tr_obs_count": 10,
+    "inat_taxon_id": 7102,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94321119/medium.jpg",
+    "photo_attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning"
+  },
+  {
+    "scientific_name": "Acrocephalus agricola",
+    "english_name": "Paddyfield Warbler",
+    "tr_obs_count": 10,
+    "inat_taxon_id": 116791,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152057555/medium.jpeg",
+    "photo_attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY), uploaded by Andrew Bazdyrev"
+  },
+  {
+    "scientific_name": "Phalaropus lobatus",
+    "english_name": "Red-necked Phalarope",
+    "tr_obs_count": 9,
+    "inat_taxon_id": 3959,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438438392/medium.jpeg",
+    "photo_attribution": "(c) Yinan Li, some rights reserved (CC BY-NC), uploaded by Yinan Li"
+  },
+  {
+    "scientific_name": "Xenus cinereus",
+    "english_name": "Terek Sandpiper",
+    "tr_obs_count": 9,
+    "inat_taxon_id": 3969,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209189029/medium.jpeg",
+    "photo_attribution": "(c) Phuwarin Suchartbunmak, some rights reserved (CC BY-NC), uploaded by Phuwarin Suchartbunmak"
+  },
+  {
+    "scientific_name": "Locustella luscinioides",
+    "english_name": "Savi's Warbler",
+    "tr_obs_count": 9,
+    "inat_taxon_id": 116940,
+    "photo_url": "https://static.inaturalist.org/photos/68698799/medium.jpg",
+    "photo_attribution": "(c) Matulevičiūtė Živilė, all rights reserved, uploaded by Matulevičiūtė Živilė"
+  },
+  {
+    "scientific_name": "Plectrophenax nivalis",
+    "english_name": "Snow Bunting",
+    "tr_obs_count": 9,
+    "inat_taxon_id": 117059,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113763306/medium.jpeg",
+    "photo_attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC), uploaded by Pavel Shukov"
+  },
+  {
+    "scientific_name": "Eudromias morinellus",
+    "english_name": "Eurasian Dotterel",
+    "tr_obs_count": 8,
+    "inat_taxon_id": 4788,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1935751/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Vanellus indicus",
+    "english_name": "Red-wattled Lapwing",
+    "tr_obs_count": 8,
+    "inat_taxon_id": 4871,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355435204/medium.jpeg",
+    "photo_attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC), uploaded by Matthieu Gauvain"
+  },
+  {
+    "scientific_name": "Aythya marila",
+    "english_name": "Greater Scaup",
+    "tr_obs_count": 8,
+    "inat_taxon_id": 7047,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96033692/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Marmaronetta angustirostris",
+    "english_name": "Marbled Duck",
+    "tr_obs_count": 8,
+    "inat_taxon_id": 7139,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174739586/medium.jpg",
+    "photo_attribution": "(c) jjulio2000, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Melopsittacus undulatus",
+    "english_name": "Budgerigar",
+    "tr_obs_count": 8,
+    "inat_taxon_id": 19339,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66388650/medium.jpg",
+    "photo_attribution": "(c) Joseph j7uy5, some rights reserved (CC BY-NC-SA)"
+  },
+  {
+    "scientific_name": "Bucanetes mongolicus",
+    "english_name": "Mongolian Finch",
+    "tr_obs_count": 8,
+    "inat_taxon_id": 145292,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248617/medium.jpg",
+    "photo_attribution": "(c) Sergey Yeliseev, some rights reserved (CC BY-NC-ND)"
+  },
+  {
+    "scientific_name": "Alaudala rufescens",
+    "english_name": "Mediterranean Short-toed Lark",
+    "tr_obs_count": 8,
+    "inat_taxon_id": 546379,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77058327/medium.jpeg",
+    "photo_attribution": "(c) Mourad Harzallah, some rights reserved (CC BY), uploaded by Mourad Harzallah"
+  },
+  {
+    "scientific_name": "Anarhynchus asiaticus",
+    "english_name": "Caspian Plover",
+    "tr_obs_count": 8,
+    "inat_taxon_id": 1505622,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367454660/medium.jpg",
+    "photo_attribution": "(c) OGÜN AYDIN, some rights reserved (CC BY-NC), uploaded by OGÜN AYDIN"
+  },
+  {
+    "scientific_name": "Rissa tridactyla",
+    "english_name": "Black-legged Kittiwake",
+    "tr_obs_count": 7,
+    "inat_taxon_id": 4494,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419912377/medium.jpg",
+    "photo_attribution": "(c) Marion Goascoz, some rights reserved (CC BY-NC), uploaded by Marion Goascoz"
+  },
+  {
+    "scientific_name": "Vanellus leucurus",
+    "english_name": "White-tailed Lapwing",
+    "tr_obs_count": 7,
+    "inat_taxon_id": 4860,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338982895/medium.jpeg",
+    "photo_attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC), uploaded by Pavel Shukov"
+  },
+  {
+    "scientific_name": "Alopochen aegyptiaca",
+    "english_name": "Egyptian Goose",
+    "tr_obs_count": 7,
+    "inat_taxon_id": 72486,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130517490/medium.jpeg",
+    "photo_attribution": "(c) Luís Lourenço, some rights reserved (CC BY-NC-ND), uploaded by Luís Lourenço"
+  },
+  {
+    "scientific_name": "Locustella fluviatilis",
+    "english_name": "River Warbler",
+    "tr_obs_count": 7,
+    "inat_taxon_id": 116938,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/133610841/medium.jpeg",
+    "photo_attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC), uploaded by Pavel Shukov"
+  },
+  {
+    "scientific_name": "Phylloscopus inornatus",
+    "english_name": "Yellow-browed Warbler",
+    "tr_obs_count": 7,
+    "inat_taxon_id": 117028,
+    "photo_url": "https://static.inaturalist.org/photos/445502991/medium.jpeg",
+    "photo_attribution": "(c) Titouan Roguet, all rights reserved, uploaded by Titouan Roguet"
+  },
+  {
+    "scientific_name": "Phylloscopus proregulus",
+    "english_name": "Pallas's Leaf Warbler",
+    "tr_obs_count": 7,
+    "inat_taxon_id": 117041,
+    "photo_url": "https://static.inaturalist.org/photos/36967573/medium.jpeg",
+    "photo_attribution": "(c) Kuok Benny, all rights reserved, uploaded by Kuok Benny"
+  },
+  {
+    "scientific_name": "Melanitta nigra",
+    "english_name": "Common Scoter",
+    "tr_obs_count": 7,
+    "inat_taxon_id": 144221,
+    "photo_url": "https://static.inaturalist.org/photos/614954809/medium.jpg",
+    "photo_attribution": "(c) Tiago Guerreiro, all rights reserved, uploaded by Tiago Guerreiro"
+  },
+  {
+    "scientific_name": "Phylloscopus nitidus",
+    "english_name": "Green Warbler",
+    "tr_obs_count": 7,
+    "inat_taxon_id": 144925,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208254975/medium.jpg",
+    "photo_attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC), uploaded by Геннадий Колотин"
+  },
+  {
+    "scientific_name": "Lyrurus mlokosiewiczi",
+    "english_name": "Caucasian Grouse",
+    "tr_obs_count": 7,
+    "inat_taxon_id": 1289696,
+    "photo_url": "https://static.inaturalist.org/photos/65780613/medium.jpg",
+    "photo_attribution": "(c) Carlos N. G. Bocos, all rights reserved, uploaded by Carlos N. G. Bocos"
+  },
+  {
+    "scientific_name": "Cursorius cursor",
+    "english_name": "Cream-coloured Courser",
+    "tr_obs_count": 6,
+    "inat_taxon_id": 4595,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345230330/medium.jpg",
+    "photo_attribution": "(c) Carlo, some rights reserved (CC BY-NC), uploaded by Carlo"
+  },
+  {
+    "scientific_name": "Certhia familiaris",
+    "english_name": "Eurasian Treecreeper",
+    "tr_obs_count": 6,
+    "inat_taxon_id": 7450,
+    "photo_url": "https://static.inaturalist.org/photos/29333045/medium.jpeg",
+    "photo_attribution": "(c) Михаил Кузьмин, all rights reserved, uploaded by Михаил Кузьмин"
+  },
+  {
+    "scientific_name": "Aquila fasciata",
+    "english_name": "Bonelli's Eagle",
+    "tr_obs_count": 6,
+    "inat_taxon_id": 144467,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6974428/medium.jpg",
+    "photo_attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  {
+    "scientific_name": "Anthus japonicus",
+    "english_name": "Siberian Pipit",
+    "tr_obs_count": 6,
+    "inat_taxon_id": 1580267,
+    "photo_url": "https://static.inaturalist.org/photos/412206562/medium.jpeg",
+    "photo_attribution": "(c) Çağan Abbasoğlu, all rights reserved, uploaded by Çağan Abbasoğlu"
+  },
+  {
+    "scientific_name": "Tetrax tetrax",
+    "english_name": "Little Bustard",
+    "tr_obs_count": 5,
+    "inat_taxon_id": 132,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144406705/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  },
+  {
+    "scientific_name": "Emberiza leucocephalos",
+    "english_name": "Pine Bunting",
+    "tr_obs_count": 5,
+    "inat_taxon_id": 9210,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55747329/medium.jpg",
+    "photo_attribution": "(c) alexdersu, some rights reserved (CC BY-NC)"
+  },
+  {
+    "scientific_name": "Aegolius funereus",
+    "english_name": "Boreal Owl",
+    "tr_obs_count": 5,
+    "inat_taxon_id": 20359,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43710040/medium.jpg",
+    "photo_attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC), uploaded by Геннадий Колотин"
+  },
+  {
+    "scientific_name": "Schoeniclus rusticus",
+    "english_name": "Rustic Bunting",
+    "tr_obs_count": 5,
+    "inat_taxon_id": 1081583,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684147649/medium.jpg",
+    "photo_attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC), uploaded by Erik Eckstein"
+  },
+  {
+    "scientific_name": "Anarhynchus atrifrons",
+    "english_name": "Tibetan Sand-Plover",
+    "tr_obs_count": 5,
+    "inat_taxon_id": 1505780,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500551435/medium.jpeg",
+    "photo_attribution": "(c) Геннадий Дякин, some rights reserved (CC BY-NC), uploaded by Геннадий Дякин"
+  },
+  {
+    "scientific_name": "Stercorarius pomarinus",
+    "english_name": "Pomarine Jaeger",
+    "tr_obs_count": 4,
+    "inat_taxon_id": 4491,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2950828/medium.jpg",
+    "photo_attribution": "(c) Nigel Voaden, some rights reserved (CC BY)"
+  },
+  {
+    "scientific_name": "Vanellus gregarius",
+    "english_name": "Sociable Lapwing",
+    "tr_obs_count": 4,
+    "inat_taxon_id": 4858,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320127133/medium.jpg",
+    "photo_attribution": "(c) Shlomi Levi, some rights reserved (CC BY-NC), uploaded by Shlomi Levi"
+  },
+  {
+    "scientific_name": "Egretta gularis",
+    "english_name": "Western Reef Heron",
+    "tr_obs_count": 4,
+    "inat_taxon_id": 4935,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119813364/medium.jpeg",
+    "photo_attribution": "(c) amolmm, some rights reserved (CC BY-NC), uploaded by amolmm"
+  },
+  {
+    "scientific_name": "Cygnus atratus",
+    "english_name": "Black Swan",
+    "tr_obs_count": 4,
+    "inat_taxon_id": 6914,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464046604/medium.jpg",
+    "photo_attribution": "(c) Kevin Yonando, some rights reserved (CC BY-NC), uploaded by Kevin Yonando"
+  },
+  {
+    "scientific_name": "Mergus merganser",
+    "english_name": "Common Merganser",
+    "tr_obs_count": 4,
+    "inat_taxon_id": 7004,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073271/medium.jpg",
+    "photo_attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab"
+  },
+  {
+    "scientific_name": "Lanius isabellinus",
+    "english_name": "Isabelline Shrike",
+    "tr_obs_count": 4,
+    "inat_taxon_id": 12042,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339525787/medium.jpeg",
+    "photo_attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC), uploaded by Pavel Shukov"
+  },
+  {
+    "scientific_name": "Anthus richardi",
+    "english_name": "Richard's Pipit",
+    "tr_obs_count": 4,
+    "inat_taxon_id": 13726,
+    "photo_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211789264/medium.jpg",
+    "photo_attribution": "(c) Анна Голубева, some rights reserved (CC BY-NC-ND), uploaded by Анна Голубева"
+  }
+]

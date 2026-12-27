@@ -1,0 +1,18 @@
+﻿category,label,expected_sci,agent_status,gate_label,aves_prob,pred_top1_sci,pred_top1_prob,pred_top1_cos,in_top3,in_top5,gbif_valid,gbif_tr_count,resolved_tr_name,editor_score,vision_sec,total_sec,warnings
+standard,Ak kuyruksallayan,Motacilla alba,COMPLETED,Aves,0.9822,Motacilla alba,0.9128,0.3235,True,True,True,47115,Ak kuyruksallayan,100,0.186,2.94,
+standard,Kızılgerdan,Erithacus rubecula,COMPLETED,Aves,0.9222,Erithacus rubecula,0.9786,0.326,True,True,True,39732,Kızılgerdan,100,0.188,3.48,
+standard,İspinoz,Fringilla coelebs,COMPLETED,Aves,0.9983,Fringilla coelebs,0.9958,0.3386,True,True,True,58487,Bayağı ispinoz,100,0.194,2.69,
+standard,Kerkenez,Falco tinnunculus,COMPLETED,Aves,0.9942,Falco tinnunculus,0.8602,0.3397,True,True,True,27700,Bayağı kerkenez,100,0.195,1.78,
+standard,Küçük kerkenez,Falco naumanni,COMPLETED,Aves,0.9948,Falco naumanni,0.9973,0.3528,True,True,True,3297,Küçük kerkenez,100,0.196,2.04,
+standard,Saksağan,Pica pica,COMPLETED,Aves,0.9902,Pica pica,0.9989,0.3234,True,True,True,0,Avrupa saksağanı,100,0.203,2.18,'Pica pica' gecerli bir tur ancak GBIF'te Turkiye kaydi 0; bolgesel tutarlilik zayif.
+standard,Serçe,Passer domesticus,COMPLETED,Aves,0.9972,Passer domesticus,0.9947,0.3689,True,True,True,87137,Bayağı serçe,100,0.202,2.16,
+standard,Büyük baştankara,Parus major,COMPLETED,Aves,0.9499,Parus major,0.9995,0.3433,True,True,True,59490,büyük baştankara,100,0.199,1.78,
+standard,Karabatak,Phalacrocorax carbo,COMPLETED,Aves,0.9432,Phalacrocorax carbo,0.8439,0.3204,True,True,True,0,Karabatak,100,0.201,1.11,'Phalacrocorax carbo' gecerli bir tur ancak GBIF'te Turkiye kaydi 0; bolgesel tutarlilik zayif.
+standard,Gri balıkçıl,Ardea cinerea,COMPLETED,Aves,0.9905,Ardea cinerea,0.9986,0.3383,True,True,True,0,Gri balıkçıl,100,0.197,1.74,'Ardea cinerea' gecerli bir tur ancak GBIF'te Turkiye kaydi 0; bolgesel tutarlilik zayif.
+blurred,Bulanık Ak kuyruksallayan,Motacilla alba,COMPLETED,Aves,0.9754,Motacilla alba,0.8632,0.3233,True,True,True,47115,Ak kuyruksallayan,100,0.208,0.21,Fotograf bulanik gorunuyor (netlik skoru=11.44); sonuc insan gozuyle teyit edilmelidir.
+distant,Uzakta İspinoz,Fringilla coelebs,REJECTED_NON_BIRD,Fungi,0.0037,Nannus troglodytes,0.3686,0.2959,False,False,False,0,,0,0.209,0.21,
+multi_bird,İki Kuş (Kuyruksallayan+Guguk),Motacilla alba + Cuculus canorus,API_ERROR_STOP,Aves,0.9887,Cuculus canorus,0.7879,0.3205,False,False,False,0,bayağı guguk,0,0.207,2.17,
+non_bird,Kuş Değil (Kedi),NON_BIRD,REJECTED_NON_BIRD,Mammalia,0.004,Phylloscopus collybita,0.1711,0.2137,False,False,False,0,,0,0.193,0.2,
+out_of_scope,Kapsam Dışı Tür (Kuzey Kardinali),Cardinalis cardinalis (TR Dışı),UNCERTAIN_STOP,Aves,0.9832,Carpodacus erythrinus,0.9023,0.2426,False,False,False,0,,0,0.195,0.2,
+offline,İnternet Kesintisi Testi,Motacilla alba,OFFLINE_STOP,Aves,0.9822,Motacilla alba,0.9128,0.3235,True,True,False,0,,0,0.192,0.19,
+api_error,Kaynak API Hatası Testi,Motacilla alba,API_ERROR_STOP,Aves,0.9822,Motacilla alba,0.9128,0.3235,True,True,False,0,,0,0.193,0.19,

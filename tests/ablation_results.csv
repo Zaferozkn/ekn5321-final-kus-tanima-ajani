@@ -1,0 +1,13 @@
+scenario_id,had_defect,single_agent_published,dual_round1_approved,dual_round1_score,dual_fixed_via_feedback,dual_final_approved
+S01_clean_flying,False,True,True,100,False,True
+S02_clean_general,False,True,True,100,False,True
+S03_clean_water,False,True,True,100,False,True
+S04_clean_ground,False,True,True,100,False,True
+S05_clean_singing,False,True,True,100,False,True
+S06_clean_branch,False,True,True,100,False,True
+S07_ungrounded_65cm,True,True,False,70,True,True
+S08_missing_sci_name,True,True,False,75,True,True
+S09_placeholder_tbd,True,True,False,90,True,True
+S10_over_2200_chars,True,True,False,92,True,True
+S11_too_short_and_no_tags,True,True,False,58,True,True
+S12_ungrounded_speed_120km,True,True,False,85,True,True

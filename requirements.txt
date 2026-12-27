@@ -1,0 +1,8 @@
+# Python 3.10 - 3.14 (Windows 64-bit) uyumlu bagimliliklar
+# Not: torch ve torchvision KURULUM.bat icinde hafif CPU indeksinden kurulur.
+open-clip-torch>=4.0.0
+huggingface-hub>=0.25.0
+streamlit>=1.40.0
+requests>=2.32.0
+Pillow>=10.0.0
+numpy>=2.0.0

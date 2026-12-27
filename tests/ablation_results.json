@@ -1,0 +1,127 @@
+{
+  "total_scenarios": 12,
+  "single_agent": {
+    "hatali_icerik_sayisi": 6,
+    "kaynaksiz_bilgi_sayisi": 3,
+    "yanlis_paylasim_karari": 6,
+    "geri_bildirimle_duzeltilen": 0,
+    "ortalama_denetim_suresi_ms": 0.001
+  },
+  "dual_agent": {
+    "hatali_icerik_sayisi": 0,
+    "kaynaksiz_bilgi_sayisi": 0,
+    "yanlis_paylasim_karari": 0,
+    "geri_bildirimle_duzeltilen": 6,
+    "ortalama_denetim_suresi_ms": 0.094
+  },
+  "scenarios": [
+    {
+      "scenario_id": "S01_clean_flying",
+      "had_defect": false,
+      "single_agent_published": true,
+      "dual_round1_approved": true,
+      "dual_round1_score": 100,
+      "dual_fixed_via_feedback": false,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S02_clean_general",
+      "had_defect": false,
+      "single_agent_published": true,
+      "dual_round1_approved": true,
+      "dual_round1_score": 100,
+      "dual_fixed_via_feedback": false,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S03_clean_water",
+      "had_defect": false,
+      "single_agent_published": true,
+      "dual_round1_approved": true,
+      "dual_round1_score": 100,
+      "dual_fixed_via_feedback": false,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S04_clean_ground",
+      "had_defect": false,
+      "single_agent_published": true,
+      "dual_round1_approved": true,
+      "dual_round1_score": 100,
+      "dual_fixed_via_feedback": false,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S05_clean_singing",
+      "had_defect": false,
+      "single_agent_published": true,
+      "dual_round1_approved": true,
+      "dual_round1_score": 100,
+      "dual_fixed_via_feedback": false,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S06_clean_branch",
+      "had_defect": false,
+      "single_agent_published": true,
+      "dual_round1_approved": true,
+      "dual_round1_score": 100,
+      "dual_fixed_via_feedback": false,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S07_ungrounded_65cm",
+      "had_defect": true,
+      "single_agent_published": true,
+      "dual_round1_approved": false,
+      "dual_round1_score": 70,
+      "dual_fixed_via_feedback": true,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S08_missing_sci_name",
+      "had_defect": true,
+      "single_agent_published": true,
+      "dual_round1_approved": false,
+      "dual_round1_score": 75,
+      "dual_fixed_via_feedback": true,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S09_placeholder_tbd",
+      "had_defect": true,
+      "single_agent_published": true,
+      "dual_round1_approved": false,
+      "dual_round1_score": 90,
+      "dual_fixed_via_feedback": true,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S10_over_2200_chars",
+      "had_defect": true,
+      "single_agent_published": true,
+      "dual_round1_approved": false,
+      "dual_round1_score": 92,
+      "dual_fixed_via_feedback": true,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S11_too_short_and_no_tags",
+      "had_defect": true,
+      "single_agent_published": true,
+      "dual_round1_approved": false,
+      "dual_round1_score": 58,
+      "dual_fixed_via_feedback": true,
+      "dual_final_approved": true
+    },
+    {
+      "scenario_id": "S12_ungrounded_speed_120km",
+      "had_defect": true,
+      "single_agent_published": true,
+      "dual_round1_approved": false,
+      "dual_round1_score": 85,
+      "dual_fixed_via_feedback": true,
+      "dual_final_approved": true
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+ "slides": [
+  {
+   "n": 1,
+   "kind": "cover",
+   "title": "Otonom Ku\u015f Tan\u0131ma ve \u0130\u00e7erik \u00dcretim Ajan\u0131",
+   "bg": "1F3B2D",
+   "has_notes": true
+  },
+  {
+   "n": 2,
+   "kind": "split_image",
+   "title": "Yaln\u0131zca foto\u011frafla u\u00e7tan uca yerel \u00e7\u00f6z\u00fcm",
+   "bg": "FFFFFF",
+   "kicker": "1 \u00b7 Problem ve Ama\u00e7",
+   "has_notes": true
+  },
+  {
+   "n": 3,
+   "kind": "comparison",
+   "title": "S\u0131radan yapay zek\u00e2 uygulamas\u0131 vs. Yapay zek\u00e2 ajan\u0131",
+   "bg": "F2F5F1",
+   "kicker": "2 \u00b7 Kavramsal \u00c7er\u00e7eve",
+   "icon": "chat_bubble",
+   "has_notes": true
+  },
+  {
+   "n": 4,
+   "kind": "table",
+   "title": "\u00d6nceki prototipler neden ba\u015far\u0131s\u0131z oldu?",
+   "bg": "FFFFFF",
+   "kicker": "3 \u00b7 \u00d6nceki Deneyler",
+   "has_notes": true
+  },
+  {
+   "n": 5,
+   "kind": "cards",
+   "title": "Neden BioCLIP 1 + Yerel Hibrit Mimari?",
+   "bg": "F2F5F1",
+   "kicker": "4 \u00b7 Model Se\u00e7imi",
+   "icon": "biotech",
+   "has_notes": true
+  },
+  {
+   "n": 6,
+   "kind": "steps",
+   "title": "Ajan\u0131n 5 a\u015famal\u0131 otonom \u00e7al\u0131\u015fma ak\u0131\u015f\u0131",
+   "bg": "FFFFFF",
+   "kicker": "5 \u00b7 Sistem Mimarisi",
+   "has_notes": true
+  },
+  {
+   "n": 7,
+   "kind": "icon_list",
+   "title": "Hal\u00fcsinasyon ve yanl\u0131\u015f tahmin nas\u0131l \u00f6nleniyor?",
+   "bg": "F2F5F1",
+   "kicker": "6 \u00b7 Do\u011frulama ve G\u00fcvenlik",
+   "icon": "fact_check",
+   "has_notes": true
+  },
+  {
+   "n": 8,
+   "kind": "kpi_row",
+   "title": "10 T\u00fcrkiye ku\u015funda u\u00e7tan uca ger\u00e7ek test performans\u0131",
+   "bg": "FFFFFF",
+   "kicker": "7 \u00b7 Deneysel Sonu\u00e7lar",
+   "icon": "check_circle",
+   "has_notes": true
+  },
+  {
+   "n": 9,
+   "kind": "split_image",
+   "title": "Kosin\u00fcs e\u015fi\u011fi kapsam d\u0131\u015f\u0131 t\u00fcr\u00fc nas\u0131l yakalad\u0131?",
+   "bg": "F2F5F1",
+   "kicker": "8 \u00b7 S\u0131n\u0131r Durumu Analizi",
+   "has_notes": true
+  },
+  {
+   "n": 10,
+   "kind": "split_image",
+   "title": "RAM t\u00fcketimi %73 d\u00fc\u015ft\u00fc, T\u00fcrk\u00e7e aray\u00fcz haz\u0131r",
+   "bg": "FFFFFF",
+   "kicker": "9 \u00b7 Donan\u0131m ve Aray\u00fcz",
+   "has_notes": true
+  },
+  {
+   "n": 11,
+   "kind": "two_column",
+   "title": "D\u00fcr\u00fcst s\u0131n\u0131rl\u0131l\u0131k de\u011ferlendirmesi ve yol haritas\u0131",
+   "bg": "F2F5F1",
+   "kicker": "10 \u00b7 S\u0131n\u0131rl\u0131l\u0131klar ve Gelecek",
+   "has_notes": true
+  },
+  {
+   "n": 12,
+   "kind": "closing",
+   "title": "Do\u011frulanabilir, \u00fccretsiz ve yerel bir yapay zek\u00e2 ajan\u0131",
+   "bg": "1F3B2D",
+   "kicker": "Sonu\u00e7",
+   "icon": "eco",
+   "has_notes": true
+  },
+  {
+   "n": 13,
+   "kind": "sources",
+   "title": "Kaynaklar ve Referanslar",
+   "bg": "1F3B2D",
+   "kicker": "References",
+   "has_notes": true
+  }
+ ],
+ "warnings": [
+  "slide 2: bullets shrunk 12.5->12.0pt to fit"
+ ],
+ "theme": {
+  "bg_dark": "1F3B2D",
+  "bg_light": "FFFFFF",
+  "tint": "F2F5F1",
+  "accent": "2F6B4F",
+  "accent2": "B45309",
+  "text": "1A2B22",
+  "muted": "5F6F66",
+  "on_dark": "FFFFFF",
+  "on_dark_muted": "CBD5E1",
+  "display_font": "Cambria",
+  "body_font": "Calibri",
+  "card_style": "tint",
+  "radius": 0.12,
+  "footer": "",
+  "page_numbers": false,
+  "kicker_numbering": false,
+  "alternate_tint_slides": true,
+  "size": "16:9"
+ }
+}
